@@ -1,0 +1,12 @@
+{
+  "answer": "Срок первого ответа зависит от условий обращения, которые в вопросе не названы: от тарифа workspace и приоритета инцидента (в разборе обращений эти поля заполняются до оценки). Также учтите: цель первого ответа не обещает срока восстановления. Уточните, пожалуйста: какой тариф у workspace (Starter, Team или Enterprise) и каков приоритет инцидента (P1–P4)?",
+  "citations": [
+    {
+      "document_id": "doc-response-targets",
+      "chunk_id": "doc-response-targets::chunk-02",
+      "quote": "Цель первого ответа не обещает срока восстановления.",
+      "original_ref": "documents/Клиентский сервис/response targets final.xlsx · лист «Targets», строка 3"
+    }
+  ],
+  "decision": "clarify"
+}

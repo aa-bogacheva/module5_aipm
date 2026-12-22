@@ -1,0 +1,74 @@
+{
+  "status": "finalized",
+  "capture_id": "capture-2dba3d23e435428b96a7fe1bf863385e",
+  "query_id": "query-0083d03232274d8384d09d6654efb5ba",
+  "index_id": "index-62287028bc0740239d8e6ecce80487f8",
+  "question": "Какие условия ротации ключа API?",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "context_state": "available",
+  "answer": "Сервисный ключ API ротируют не реже одного раза в 90 календарных дней; отсчёт по календарю, обсуждение обновления нельзя бесконечно переносить. Появление нового ключа само по себе ротацию не завершает: переход закончен, когда новый ключ проверен, а старый отозван. Оставленный «на всякий случай» прежний ключ остаётся активным средством доступа, поэтому в работе различают создание, проверку и отзыв ключа.",
+  "citations": [
+    {
+      "document_id": "doc-key-rotation",
+      "chunk_id": "doc-key-rotation::chunk-02",
+      "quote": "Ключ API ротируют не реже одного раза в 90 календарных дней.",
+      "original_ref": "documents/Платформа и интеграции/Ротация ключей.md · строка 5",
+      "title": "Ротация сервисного ключа без потери контекста",
+      "section": "Ротация сервисного ключа без потери контекста",
+      "locator": "строка 5",
+      "source_path": "documents/Платформа и интеграции/Ротация ключей.md",
+      "corpus_path": "corpus/doc-key-rotation.md",
+      "source_language": "ru",
+      "source_format": "md",
+      "translated": false,
+      "line_start": 22,
+      "line_end": 22
+    },
+    {
+      "document_id": "doc-key-rotation",
+      "chunk_id": "doc-key-rotation::chunk-02",
+      "quote": "Переход закончен тогда, когда новый проверен, а старый отозван.",
+      "original_ref": "documents/Платформа и интеграции/Ротация ключей.md · строка 5",
+      "title": "Ротация сервисного ключа без потери контекста",
+      "section": "Ротация сервисного ключа без потери контекста",
+      "locator": "строка 5",
+      "source_path": "documents/Платформа и интеграции/Ротация ключей.md",
+      "corpus_path": "corpus/doc-key-rotation.md",
+      "source_language": "ru",
+      "source_format": "md",
+      "translated": false,
+      "line_start": 22,
+      "line_end": 22
+    }
+  ],
+  "decision": "answer",
+  "artifact_paths": {
+    "result": "evidence/result-capture-2dba3d23e435428b96a7fe1bf863385e.json",
+    "trace": "evidence/trace-capture-2dba3d23e435428b96a7fe1bf863385e.json",
+    "citation-map": "evidence/citation-map-capture-2dba3d23e435428b96a7fe1bf863385e.json"
+  }
+}

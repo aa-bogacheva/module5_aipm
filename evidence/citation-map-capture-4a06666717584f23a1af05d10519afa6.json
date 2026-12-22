@@ -1,0 +1,81 @@
+{
+  "capture_id": "capture-4a06666717584f23a1af05d10519afa6",
+  "index_id": "index-62287028bc0740239d8e6ecce80487f8",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "mappings": [
+    {
+      "citation_number": 1,
+      "citation": {
+        "document_id": "doc-quotas",
+        "chunk_id": "doc-quotas::chunk-01",
+        "quote": "Тариф или предмет: Team | Правило или операция: Максимальный размер одного вложения составляет 100 MiB.",
+        "original_ref": "documents/Рабочие копии/квоты для презентации.csv · строки 2–37"
+      },
+      "hit_rank": 2,
+      "chunk_id": "doc-quotas::chunk-01",
+      "document_id": "doc-quotas",
+      "title": "Квоты тарифов для презентации",
+      "section": "Таблица: квоты для презентации",
+      "locator": "строки 2–37",
+      "source_path": "documents/Рабочие копии/квоты для презентации.csv",
+      "corpus_path": "corpus/doc-quotas.md",
+      "source_language": "ru",
+      "source_format": "csv",
+      "translated": false,
+      "line_start": 18,
+      "line_end": 53,
+      "document_sha256": "80d13abfafbd4b8f5999f7e5ece4e6859dc983b90271e713a45ccdaaab301dad",
+      "original_sha256": "a3af50c4eaf198e18c7a14a7c541fa6d07db41910fcbe1b5558b1342809bb5ce",
+      "chunk_sha256": "b2050631ee3c44786dc7a2c66feb9153bed2e26d66b0a0a7e38b90d8a1358c0f"
+    },
+    {
+      "citation_number": 2,
+      "citation": {
+        "document_id": "doc-limits",
+        "chunk_id": "doc-limits::chunk-02",
+        "quote": "Сначала уточните тариф рабочего пространства. Размер хранилища и размер одного файла — разные ограничения.",
+        "original_ref": "documents/Платформа и интеграции/Лимиты файлов.xlsx · лист «Тарифы», строка 3"
+      },
+      "hit_rank": 3,
+      "chunk_id": "doc-limits::chunk-02",
+      "document_id": "doc-limits",
+      "title": "Размер одного вложения (лимиты файлов)",
+      "section": "Введение",
+      "locator": "лист «Тарифы», строка 3",
+      "source_path": "documents/Платформа и интеграции/Лимиты файлов.xlsx",
+      "corpus_path": "corpus/doc-limits.md",
+      "source_language": "ru",
+      "source_format": "xlsx",
+      "translated": false,
+      "line_start": 19,
+      "line_end": 19,
+      "document_sha256": "78add17dfb273e863036b241baddd34e12f0779e00bc7008359fdf2ec278a381",
+      "original_sha256": "737b259e9b39a9312331ee1b0d9a9e412d77098276b5ef63f17ab9ff829febac",
+      "chunk_sha256": "a060401bf173568dcb48bf48ab33f8c240a341554281af7dc345b075a4aff513"
+    }
+  ]
+}

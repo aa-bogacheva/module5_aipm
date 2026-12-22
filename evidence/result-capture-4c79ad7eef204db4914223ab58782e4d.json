@@ -1,0 +1,58 @@
+{
+  "status": "finalized",
+  "capture_id": "capture-4c79ad7eef204db4914223ab58782e4d",
+  "query_id": "query-1b64fcba7d9d4c598332c5472a560f74",
+  "index_id": "index-187c83a0077349a4950fd7b6b2b1662d",
+  "question": "В течение какого срока на тарифе Team можно восстановить удалённый объект?",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "context_state": "available",
+  "answer": "На тарифе Team восстановление удалённого объекта доступно в течение 30 календарных дней после удаления. Отсчёт по календарю от момента удаления; для конкретного обращения нужно проверить время удаления объекта.",
+  "citations": [
+    {
+      "document_id": "doc-trash",
+      "chunk_id": "doc-trash::chunk-05",
+      "quote": "Для Team восстановление доступно в течение 30 календарных дней после удаления; проверим время этой карточки",
+      "original_ref": "documents/Клиентский сервис/Корзина и восстановление.md · строка 13",
+      "title": "Корзина: разговор с клиентом и восстановление",
+      "section": "Как считать оставшееся время",
+      "locator": "строка 13",
+      "source_path": "documents/Клиентский сервис/Корзина и восстановление.md",
+      "corpus_path": "corpus/doc-trash.md",
+      "source_language": "ru",
+      "source_format": "md",
+      "translated": false,
+      "line_start": 34,
+      "line_end": 34
+    }
+  ],
+  "decision": "answer",
+  "artifact_paths": {
+    "result": "evidence/result-capture-4c79ad7eef204db4914223ab58782e4d.json",
+    "trace": "evidence/trace-capture-4c79ad7eef204db4914223ab58782e4d.json",
+    "citation-map": "evidence/citation-map-capture-4c79ad7eef204db4914223ab58782e4d.json"
+  }
+}

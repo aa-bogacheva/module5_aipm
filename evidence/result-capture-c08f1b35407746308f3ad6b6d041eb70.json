@@ -1,0 +1,74 @@
+{
+  "status": "finalized",
+  "capture_id": "capture-c08f1b35407746308f3ad6b6d041eb70",
+  "query_id": "query-96b27c452a834db18b5f2bfe603b9d75",
+  "index_id": "index-62287028bc0740239d8e6ecce80487f8",
+  "question": "Как передать владение workspace другому участнику?",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "context_state": "available",
+  "answer": "Передачу выполняет действующий владелец workspace через приглашение новому владельцу. Условия: получатель уже должен быть действующим участником workspace с подтверждённым email, и у обеих сторон включена MFA; если будущий владелец ещё не приглашён — сначала завершают обычное приглашение. До принятия получателем роль владельца не считается изменённой. Секретные данные (коды MFA, пароль, резервные коды) собирать не нужно — достаточно подтверждения выполнения условий в переписке. После принятия сверьте новое состояние ролей и время в аудите. При совпадении имён ориентируйтесь на учётные записи, а не на отображаемое имя.",
+  "citations": [
+    {
+      "document_id": "doc-owner-transfer",
+      "chunk_id": "doc-owner-transfer::chunk-16",
+      "quote": "Получатель должен уже быть действующим участником с подтверждённым email, а у обеих сторон должна быть включена MFA. Если будущий владелец ещё не приглашён, сначала завершают обычное приглашение и проверяют его учётную запись.",
+      "original_ref": "documents/Платформа и интеграции/Передача владельца копия.docx · абзац 16",
+      "title": "Передача владения workspace",
+      "section": "Введение",
+      "locator": "абзац 16",
+      "source_path": "documents/Платформа и интеграции/Передача владельца копия.docx",
+      "corpus_path": "corpus/doc-owner-transfer.md",
+      "source_language": "ru",
+      "source_format": "docx",
+      "translated": false,
+      "line_start": 61,
+      "line_end": 61
+    },
+    {
+      "document_id": "doc-owner-transfer",
+      "chunk_id": "doc-owner-transfer::chunk-22",
+      "quote": "До принятия менеджером роль владельца не считали изменённой. После принятия сверили новое состояние ролей и записанное в аудите время вместе с двумя actor ID.",
+      "original_ref": "documents/Платформа и интеграции/Передача владельца копия.docx · абзац 22",
+      "title": "Передача владения workspace",
+      "section": "Введение",
+      "locator": "абзац 22",
+      "source_path": "documents/Платформа и интеграции/Передача владельца копия.docx",
+      "corpus_path": "corpus/doc-owner-transfer.md",
+      "source_language": "ru",
+      "source_format": "docx",
+      "translated": false,
+      "line_start": 79,
+      "line_end": 79
+    }
+  ],
+  "decision": "answer",
+  "artifact_paths": {
+    "result": "evidence/result-capture-c08f1b35407746308f3ad6b6d041eb70.json",
+    "trace": "evidence/trace-capture-c08f1b35407746308f3ad6b6d041eb70.json",
+    "citation-map": "evidence/citation-map-capture-c08f1b35407746308f3ad6b6d041eb70.json"
+  }
+}

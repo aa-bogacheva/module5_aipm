@@ -1,0 +1,36 @@
+# Окружение
+.venv/
+__pycache__/
+*.pyc
+.python-version
+
+# Скачанные модели и кеши загрузки
+models/
+.cache/
+
+# Локальный индекс и кеш поиска
+.rag_store/
+.query_cache/
+
+# Промежуточные артефакты подготовки (извлечение, логи перевода)
+build/
+
+# Временные файлы ОС и редакторов
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+~$*
+*.swp
+
+# Секреты
+.env
+.env.*
+*.key
+*.pem
+secrets*
+credentials*
+
+# Задание не публикуется
+task.md

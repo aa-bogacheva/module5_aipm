@@ -1,0 +1,106 @@
+{
+  "capture_id": "capture-1cce0781aa904987ad079b67c351125c",
+  "index_id": "index-187c83a0077349a4950fd7b6b2b1662d",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "mappings": [
+    {
+      "citation_number": 1,
+      "citation": {
+        "document_id": "doc-login-params",
+        "chunk_id": "doc-login-params::chunk-07",
+        "quote": "Параметр или операция: Перекрытие сертификатов | Значение или результат: Старый и ожидающий сертификаты принимаются одновременно 7 календарных дней. | Применение: Enterprise | Запись: Параметры Identity Platform от 1 сентября 2026",
+        "original_ref": "documents/Выгрузки/параметры-входа.csv · строки 2–34"
+      },
+      "hit_rank": 6,
+      "chunk_id": "doc-login-params::chunk-07",
+      "document_id": "doc-login-params",
+      "title": "Параметры входа Enterprise (SAML)",
+      "section": "Таблица: параметры-входа",
+      "locator": "строки 2–34",
+      "source_path": "documents/Выгрузки/параметры-входа.csv",
+      "corpus_path": "corpus/doc-login-params.md",
+      "source_language": "ru",
+      "source_format": "csv",
+      "translated": false,
+      "line_start": 18,
+      "line_end": 50,
+      "document_sha256": "4de165e4a9730631f802ed231c78e7e1cc1a65f43a202874a72e0027ba599668",
+      "original_sha256": "8cc4806e3c9094e849b171f6191fb2fb8285c6c1759209f68596ff29d76a4b4f",
+      "chunk_sha256": "dce0b6e2befae3293cd9ffbacc77350cdba6e282d358907aa4af6cf5da78ff50"
+    },
+    {
+      "citation_number": 2,
+      "citation": {
+        "document_id": "doc-saml-incident",
+        "chunk_id": "doc-saml-incident::chunk-15",
+        "quote": "Три неудачных входа в течение пятнадцати минут требуют передачи руководителю поддержки.",
+        "original_ref": "documents/Платформа и интеграции/SAML incident handling.docx · абзац 17"
+      },
+      "hit_rank": 9,
+      "chunk_id": "doc-saml-incident::chunk-15",
+      "document_id": "doc-saml-incident",
+      "title": "Эскалация инцидентов SAML",
+      "section": "Установите воздействие до изменения настроек",
+      "locator": "абзац 17",
+      "source_path": "documents/Платформа и интеграции/SAML incident handling.docx",
+      "corpus_path": "corpus/doc-saml-incident.md",
+      "source_language": "en",
+      "source_format": "docx",
+      "translated": true,
+      "line_start": 48,
+      "line_end": 48,
+      "document_sha256": "285eca55e74ceb136047ad577ae0c543eabcd7ce4d617b70537f49b5536ea26a",
+      "original_sha256": "f9db7727c20305a90dc68f28f2fc889f67075b8420ebb8aad31ff0510f0db054",
+      "chunk_sha256": "c15b9c8ac252070f2852bf123be8da23757b3d7c6b91c536c7f3fb3d86c31542"
+    },
+    {
+      "citation_number": 3,
+      "citation": {
+        "document_id": "doc-saml-incident",
+        "chunk_id": "doc-saml-incident::chunk-15",
+        "quote": "Блокировка привилегированной записи требует такой передачи немедленно; в этом случае не ждите трёх неудач или полного пятнадцатиминутного интервала.",
+        "original_ref": "documents/Платформа и интеграции/SAML incident handling.docx · абзац 17"
+      },
+      "hit_rank": 9,
+      "chunk_id": "doc-saml-incident::chunk-15",
+      "document_id": "doc-saml-incident",
+      "title": "Эскалация инцидентов SAML",
+      "section": "Установите воздействие до изменения настроек",
+      "locator": "абзац 17",
+      "source_path": "documents/Платформа и интеграции/SAML incident handling.docx",
+      "corpus_path": "corpus/doc-saml-incident.md",
+      "source_language": "en",
+      "source_format": "docx",
+      "translated": true,
+      "line_start": 48,
+      "line_end": 48,
+      "document_sha256": "285eca55e74ceb136047ad577ae0c543eabcd7ce4d617b70537f49b5536ea26a",
+      "original_sha256": "f9db7727c20305a90dc68f28f2fc889f67075b8420ebb8aad31ff0510f0db054",
+      "chunk_sha256": "c15b9c8ac252070f2852bf123be8da23757b3d7c6b91c536c7f3fb3d86c31542"
+    }
+  ]
+}

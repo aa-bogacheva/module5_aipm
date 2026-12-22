@@ -1,0 +1,24 @@
+{
+  "answer": "Обычные обратные звонки во Франции доступны с понедельника по пятницу с 09:00 до 17:00 Europe/Paris. 14 июля (национальный праздник) обычные обратные звонки не проводятся, даже если день выпадает на рабочий. Исключение — инцидент P1 на договоре Enterprise: такой звонок сохраняется и 14 июля, максимум через 45 минут после подтверждения номера контакта. Источник — французский регламент (перевод), оригинал: стр. 1.",
+  "citations": [
+    {
+      "document_id": "doc-fr-callback",
+      "chunk_id": "doc-fr-callback::chunk-03",
+      "quote": "Обычные обратные звонки доступны с понедельника по пятницу с 09:00 до 17:00 Europe/Paris.",
+      "original_ref": "documents/Франция/Rappels et jours fériés.pdf · стр. 1"
+    },
+    {
+      "document_id": "doc-fr-callback",
+      "chunk_id": "doc-fr-callback::chunk-03",
+      "quote": "14 июля обычные обратные звонки не предлагаются.",
+      "original_ref": "documents/Франция/Rappels et jours fériés.pdf · стр. 1"
+    },
+    {
+      "document_id": "doc-fr-callback",
+      "chunk_id": "doc-fr-callback::chunk-03",
+      "quote": "Для этого исключения P1 Enterprise обратный звонок происходит максимум через 45 минут после подтверждения номера контакта.",
+      "original_ref": "documents/Франция/Rappels et jours fériés.pdf · стр. 1"
+    }
+  ],
+  "decision": "answer"
+}

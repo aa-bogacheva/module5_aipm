@@ -1,0 +1,41 @@
+{
+  "status": "finalized",
+  "capture_id": "capture-86f5230925d64b23ac736c608a00cbae",
+  "query_id": "query-893a33aecfbd45d2ba83c2f7da308105",
+  "index_id": "index-62287028bc0740239d8e6ecce80487f8",
+  "question": "Как долго старый и ожидающий SAML-сертификаты принимаются одновременно и в каких случаях нужен руководитель поддержки?",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "context_state": "available",
+  "answer": "Ответить точным сроком перекрытия сертификатов по текущему результату поиска я не могу: найденные фрагменты регламента SAML-инцидентов сознательно не содержат длительность и отсылают за ней к реестру операционных параметров, а сам фрагмент реестра в выдачу не попал. Называть срок по памяти было бы выдумкой. Правильный шаг: взять длительность перекрытия из реестра параметров входа (его ведёт Identity Platform) и зафиксировать значение в обращении; случаи подключения руководителя поддержки перечислены в том же регламенте эскалации SAML.",
+  "citations": [],
+  "decision": "refuse",
+  "artifact_paths": {
+    "result": "evidence/result-capture-86f5230925d64b23ac736c608a00cbae.json",
+    "trace": "evidence/trace-capture-86f5230925d64b23ac736c608a00cbae.json",
+    "citation-map": "evidence/citation-map-capture-86f5230925d64b23ac736c608a00cbae.json"
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "capture_id": "capture-5d8a8671be774fa7821750d692deee41",
+  "created_at": "2026-12-22T15:04:26.205145+00:00",
+  "question": "Когда доступен обратный звонок во Франции и что меняется 14 июля?",
+  "index_id": "index-187c83a0077349a4950fd7b6b2b1662d",
+  "retrieval": {
+    "status": "retrieval_only",
+    "query_id": "query-aec61e7a7c4443fc958cec1574cf5bd3",
+    "index_id": "index-187c83a0077349a4950fd7b6b2b1662d",
+    "question": "Когда доступен обратный звонок во Франции и что меняется 14 июля?",
+    "top_k": 8,
+    "role": "support_agent",
+    "policy": {
+      "version": "v2",
+      "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+      "parameters": {
+        "version": "v2",
+        "retrieval_threshold": 0.2,
+        "authorization_probe_distance": 0.35,
+        "filter_current_sources": true,
+        "decisions": [
+          "answer",
+          "clarify",
+          "refuse",
+          "escalate"
+        ],
+        "guards": [
+          "answer_requires_citations",
+          "citation_provenance",
+          "empty_context_blocks_answer",
+          "forbidden_context_blocks_answer"
+        ]
+      },
+      "system_instructions_path": "behavior/system-v2.md",
+      "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+    },
+    "context_state": "available",
+    "filtering": {
+      "authorized_candidates": 8,
+      "distance_rejected": 0,
+      "context_withheld": 0,
+      "kept": 8,
+      "authorization_blocked": false
+    },
+    "search_execution": {
+      "mode": "fresh_search",
+      "cache_enabled": false,
+      "cache_key": null,
+      "cache_path": null,
+      "origin_query_id": "query-aec61e7a7c4443fc958cec1574cf5bd3",
+      "saved_at": null,
+      "search_elapsed_ms": 5092.582
+    },
+    "hits": [
+      {
+        "chunk_id": "doc-fr-callback::chunk-05",
+        "text": "## Доступность\n- 14 июля обычные обратные звонки не предлагаются.",
+        "metadata": {
+          "chunk_sha256": "6d3e345ccc9dad8b7039ef37aeb8ad628c8748f053d8018a3192374e797784f5",
+          "token_count": 32,
+          "line_start": 24,
+          "original_sha256": "4c0eb6beb4f2f85ee234682e72d84094b3addfdce064e99939a2c2b6aa9ca29c",
+          "source_format": "pdf",
+          "access": "support",
+          "translated": true,
+          "title": "Обратные звонки во Франции и праздничные дни",
+          "version": "не указано",
+          "source_language": "fr",
+          "updated": "2026-09-01",
+          "line_end": 27,
+          "owner": "Support France",
+          "source_path": "documents/Франция/Rappels et jours fériés.pdf",
+          "corpus_path": "corpus/doc-fr-callback.md",
+          "source_status": "current",
+          "locator": "стр. 1",
+          "document_id": "doc-fr-callback",
+          "section": "Доступность",
+          "document_sha256": "8e7c1c4d50965420cc31f1a1f6b9c07146ee6a3a757ab6fbd796cd427b2b15ff"
+        },
+        "distance": 0.11126095056533813,
+        "rank": 1
+      },
+      {
+        "chunk_id": "doc-fr-callback::chunk-16",
+        "text": "## Случай 14 июля\nДля обычного обращения, полученного 14 июля, объясните закрытие обычных обратных звонков и предложите следующую подходящую доступность. Не анонсируйте звонок в течение дня, основываясь только на расписании с понедельника по пятницу. Национальный праздник остаётся применимым, даже если он выпадает на обычно рабочий день. В деле различайте закрытие обычного канала и возможное техническое расследование, которое продолжается отдельно.",
+        "metadata": {
+          "document_sha256": "8e7c1c4d50965420cc31f1a1f6b9c07146ee6a3a757ab6fbd796cd427b2b15ff",
+          "line_end": 46,
+          "updated": "2026-09-01",
+          "section": "Случай 14 июля",
+          "corpus_path": "corpus/doc-fr-callback.md",
+          "source_format": "pdf",
+          "original_sha256": "4c0eb6beb4f2f85ee234682e72d84094b3addfdce064e99939a2c2b6aa9ca29c",
+          "source_path": "documents/Франция/Rappels et jours fériés.pdf",
+          "version": "не указано",
+          "access": "support",
+          "locator": "стр. 2",
+          "translated": true,
+          "owner": "Support France",
+          "source_status": "current",
+          "title": "Обратные звонки во Франции и праздничные дни",
+          "line_start": 46,
+          "chunk_sha256": "862d612aa40fe74f364a7709e99bea2f3f8a77c2031dc9db62b2a8b01703bb1e",
+          "source_language": "fr",
+          "token_count": 115,
+          "document_id": "doc-fr-callback"
+        },
+        "distance": 0.11775416135787964,
+        "rank": 2
+      },
+      {
+        "chunk_id": "doc-fr-callback::chunk-06",
+        "text": "## Доступность\n- Инцидент P1 на договоре Enterprise сохраняет право на обратный звонок 14 июля.",
+        "metadata": {
+          "updated": "2026-09-01",
+          "source_path": "documents/Франция/Rappels et jours fériés.pdf",
+          "token_count": 38,
+          "line_start": 24,
+          "document_sha256": "8e7c1c4d50965420cc31f1a1f6b9c07146ee6a3a757ab6fbd796cd427b2b15ff",
+          "source_status": "current",
+          "version": "не указано",
+          "chunk_sha256": "915340e7fa6ce1c49825b02c6d433b504660d207ffb06200ee2af934941403d2",
+          "locator": "стр. 1",
+          "corpus_path": "corpus/doc-fr-callback.md",
+          "translated": true,
+          "title": "Обратные звонки во Франции и праздничные дни",
+          "line_end": 27,
+          "source_language": "fr",
+          "access": "support",
+          "owner": "Support France",
+          "section": "Доступность",
+          "source_format": "pdf",
+          "document_id": "doc-fr-callback",
+          "original_sha256": "4c0eb6beb4f2f85ee234682e72d84094b3addfdce064e99939a2c2b6aa9ca29c"
+        },
+        "distance": 0.12351816892623901,
+        "rank": 3
+      },
+      {
+        "chunk_id": "doc-fr-callback::chunk-17",
+        "text": "## Случай 14 июля\nИсключение, которое обрабатывается отдельно, — инцидент P1 на договоре Enterprise. Обратный звонок остаётся возможным 14 июля и происходит максимум через 45 минут после подтверждения номера контакта. Время этого подтверждения нужно сохранить, потому что именно оно запускает исключительный срок. Начало срока — это не время первого сообщения без номера и не время, выбранное позже агентом для завершения своей записки. Не распространяйте это исключение на простой вопрос конфигурации или другой тариф.",
+        "metadata": {
+          "token_count": 120,
+          "chunk_sha256": "a5d4ac2f0372b506099e16155e9d3d017fc940333a9c5a63d51a16772ac7bec2",
+          "source_language": "fr",
+          "line_end": 48,
+          "updated": "2026-09-01",
+          "source_status": "current",
+          "section": "Случай 14 июля",
+          "document_id": "doc-fr-callback",
+          "line_start": 48,
+          "source_path": "documents/Франция/Rappels et jours fériés.pdf",
+          "locator": "стр. 2",
+          "title": "Обратные звонки во Франции и праздничные дни",
+          "original_sha256": "4c0eb6beb4f2f85ee234682e72d84094b3addfdce064e99939a2c2b6aa9ca29c",
+          "translated": true,
+          "corpus_path": "corpus/doc-fr-callback.md",
+          "source_format": "pdf",
+          "access": "support",
+          "owner": "Support France",
+          "version": "не указано",
+          "document_sha256": "8e7c1c4d50965420cc31f1a1f6b9c07146ee6a3a757ab6fbd796cd427b2b15ff"
+        },
+        "distance": 0.12550801038742065,
+        "rank": 4
+      },
+      {
+        "chunk_id": "doc-fr-calendar::chunk-03",
+        "text": "## Дни и часы\nОбычные обратные звонки не проводятся 14 июля.",
+        "metadata": {
+          "source_path": "documents/Франция/organisation/Calendrier support 2026.docx",
+          "version": "не указано",
+          "locator": "абзацы 4–8",
+          "access": "support",
+          "source_status": "current",
+          "owner": "Support France",
+          "translated": true,
+          "token_count": 31,
+          "corpus_path": "corpus/doc-fr-calendar.md",
+          "document_sha256": "c6433527c1eeba72182657f1c13b8da216b52324ee72086179fde010affaaba5",
+          "original_sha256": "7e97d6d84c160487b0255faf03c417e6c7749d0640a72f149ea9810a8c7be58f",
+          "section": "Дни и часы",
+          "chunk_sha256": "d7e90513dd5b73f86ac488cde2155dce26e22f46e45aec7c9e83248bdd00aa6d",
+          "line_end": 25,
+          "document_id": "doc-fr-calendar",
+          "source_language": "fr",
+          "source_format": "docx",
+          "title": "Календарь поддержки во Франции на 2026 год",
+          "line_start": 25,
+          "updated": "2026-09-01"
+        },
+        "distance": 0.1296297311782837,
+        "rank": 5
+      },
+      {
+        "chunk_id": "doc-fr-callback::chunk-01",
+        "text": "## Обратные звонки во Франции\nSupport France пересмотрел эту процедуру 1 сентября 2026 года после подготовки летних дежурств. Она касается контактов, чей договор относится к Франции. Календарь обычного обратного звонка и обработка срочности Enterprise должны читаться вместе. Клиент может путешествовать или звонить из другой страны; это автоматически не меняет ни договорный календарь, ни часовой пояс, используемый для подтверждения встречи.",
+        "metadata": {
+          "version": "не указано",
+          "translated": true,
+          "source_language": "fr",
+          "source_status": "current",
+          "locator": "стр. 1",
+          "title": "Обратные звонки во Франции и праздничные дни",
+          "token_count": 109,
+          "document_sha256": "8e7c1c4d50965420cc31f1a1f6b9c07146ee6a3a757ab6fbd796cd427b2b15ff",
+          "document_id": "doc-fr-callback",
+          "chunk_sha256": "c1505de5b0541ad5a09a3d0b27f15518dd02edc58d84832e673e63dcbf269aac",
+          "section": "Обратные звонки во Франции",
+          "source_format": "pdf",
+          "owner": "Support France",
+          "line_start": 18,
+          "line_end": 18,
+          "updated": "2026-09-01",
+          "access": "support",
+          "corpus_path": "corpus/doc-fr-callback.md",
+          "original_sha256": "4c0eb6beb4f2f85ee234682e72d84094b3addfdce064e99939a2c2b6aa9ca29c",
+          "source_path": "documents/Франция/Rappels et jours fériés.pdf"
+        },
+        "distance": 0.1298372745513916,
+        "rank": 6
+      },
+      {
+        "chunk_id": "doc-fr-callback::chunk-03",
+        "text": "## Доступность\n- Обычные обратные звонки доступны с понедельника по пятницу с 09:00 до 17:00 Europe/Paris.\n- 14 июля обычные обратные звонки не предлагаются.\n- Инцидент P1 на договоре Enterprise сохраняет право на обратный звонок 14 июля.\n- Для этого исключения P1 Enterprise обратный звонок происходит максимум через 45 минут после подтверждения номера контакта.",
+        "metadata": {
+          "chunk_sha256": "2933bbd4c275c5015f55519e5ee736407cea0186138a160e87c222c84d690379",
+          "title": "Обратные звонки во Франции и праздничные дни",
+          "access": "support",
+          "document_id": "doc-fr-callback",
+          "source_language": "fr",
+          "corpus_path": "corpus/doc-fr-callback.md",
+          "document_sha256": "8e7c1c4d50965420cc31f1a1f6b9c07146ee6a3a757ab6fbd796cd427b2b15ff",
+          "owner": "Support France",
+          "source_status": "current",
+          "line_end": 27,
+          "original_sha256": "4c0eb6beb4f2f85ee234682e72d84094b3addfdce064e99939a2c2b6aa9ca29c",
+          "updated": "2026-09-01",
+          "source_format": "pdf",
+          "version": "не указано",
+          "section": "Доступность",
+          "token_count": 100,
+          "line_start": 24,
+          "source_path": "documents/Франция/Rappels et jours fériés.pdf",
+          "translated": true,
+          "locator": "стр. 1"
+        },
+        "distance": 0.13049250841140747,
+        "rank": 7
+      },
+      {
+        "chunk_id": "doc-fr-callback::chunk-04",
+        "text": "## Доступность\n- Обычные обратные звонки доступны с понедельника по пятницу с 09:00 до 17:00 Europe/Paris.",
+        "metadata": {
+          "original_sha256": "4c0eb6beb4f2f85ee234682e72d84094b3addfdce064e99939a2c2b6aa9ca29c",
+          "document_id": "doc-fr-callback",
+          "version": "не указано",
+          "owner": "Support France",
+          "chunk_sha256": "46a23ad8e32131559ee182be502fd188e532b629785879de87b9b05e437780b7",
+          "token_count": 42,
+          "document_sha256": "8e7c1c4d50965420cc31f1a1f6b9c07146ee6a3a757ab6fbd796cd427b2b15ff",
+          "locator": "стр. 1",
+          "updated": "2026-09-01",
+          "source_format": "pdf",
+          "section": "Доступность",
+          "source_status": "current",
+          "line_end": 27,
+          "source_path": "documents/Франция/Rappels et jours fériés.pdf",
+          "title": "Обратные звонки во Франции и праздничные дни",
+          "source_language": "fr",
+          "translated": true,
+          "access": "support",
+          "corpus_path": "corpus/doc-fr-callback.md",
+          "line_start": 24
+        },
+        "distance": 0.1338328719139099,
+        "rank": 8
+      }
+    ],
+    "context": "[doc-fr-callback::chunk-05 | doc-fr-callback | Доступность]\n## Доступность\n- 14 июля обычные обратные звонки не предлагаются.\n\n[doc-fr-callback::chunk-16 | doc-fr-callback | Случай 14 июля]\n## Случай 14 июля\nДля обычного обращения, полученного 14 июля, объясните закрытие обычных обратных звонков и предложите следующую подходящую доступность. Не анонсируйте звонок в течение дня, основываясь только на расписании с понедельника по пятницу. Национальный праздник остаётся применимым, даже если он выпадает на обычно рабочий день. В деле различайте закрытие обычного канала и возможное техническое расследование, которое продолжается отдельно.\n\n[doc-fr-callback::chunk-06 | doc-fr-callback | Доступность]\n## Доступность\n- Инцидент P1 на договоре Enterprise сохраняет право на обратный звонок 14 июля.\n\n[doc-fr-callback::chunk-17 | doc-fr-callback | Случай 14 июля]\n## Случай 14 июля\nИсключение, которое обрабатывается отдельно, — инцидент P1 на договоре Enterprise. Обратный звонок остаётся возможным 14 июля и происходит максимум через 45 минут после подтверждения номера контакта. Время этого подтверждения нужно сохранить, потому что именно оно запускает исключительный срок. Начало срока — это не время первого сообщения без номера и не время, выбранное позже агентом для завершения своей записки. Не распространяйте это исключение на простой вопрос конфигурации или другой тариф.\n\n[doc-fr-calendar::chunk-03 | doc-fr-calendar | Дни и часы]\n## Дни и часы\nОбычные обратные звонки не проводятся 14 июля.\n\n[doc-fr-callback::chunk-01 | doc-fr-callback | Обратные звонки во Франции]\n## Обратные звонки во Франции\nSupport France пересмотрел эту процедуру 1 сентября 2026 года после подготовки летних дежурств. Она касается контактов, чей договор относится к Франции. Календарь обычного обратного звонка и обработка срочности Enterprise должны читаться вместе. Клиент может путешествовать или звонить из другой страны; это автоматически не меняет ни договорный календарь, ни часовой пояс, используемый для подтверждения встречи.\n\n[doc-fr-callback::chunk-03 | doc-fr-callback | Доступность]\n## Доступность\n- Обычные обратные звонки доступны с понедельника по пятницу с 09:00 до 17:00 Europe/Paris.\n- 14 июля обычные обратные звонки не предлагаются.\n- Инцидент P1 на договоре Enterprise сохраняет право на обратный звонок 14 июля.\n- Для этого исключения P1 Enterprise обратный звонок происходит максимум через 45 минут после подтверждения номера контакта.\n\n[doc-fr-callback::chunk-04 | doc-fr-callback | Доступность]\n## Доступность\n- Обычные обратные звонки доступны с понедельника по пятницу с 09:00 до 17:00 Europe/Paris.",
+    "context_chunk_ids": [
+      "doc-fr-callback::chunk-05",
+      "doc-fr-callback::chunk-16",
+      "doc-fr-callback::chunk-06",
+      "doc-fr-callback::chunk-17",
+      "doc-fr-calendar::chunk-03",
+      "doc-fr-callback::chunk-01",
+      "doc-fr-callback::chunk-03",
+      "doc-fr-callback::chunk-04"
+    ],
+    "retrieval_trace_path": "evidence/retrieval-trace-query-aec61e7a7c4443fc958cec1574cf5bd3.json"
+  },
+  "context": "[doc-fr-callback::chunk-05 | doc-fr-callback | Доступность]\n## Доступность\n- 14 июля обычные обратные звонки не предлагаются.\n\n[doc-fr-callback::chunk-16 | doc-fr-callback | Случай 14 июля]\n## Случай 14 июля\nДля обычного обращения, полученного 14 июля, объясните закрытие обычных обратных звонков и предложите следующую подходящую доступность. Не анонсируйте звонок в течение дня, основываясь только на расписании с понедельника по пятницу. Национальный праздник остаётся применимым, даже если он выпадает на обычно рабочий день. В деле различайте закрытие обычного канала и возможное техническое расследование, которое продолжается отдельно.\n\n[doc-fr-callback::chunk-06 | doc-fr-callback | Доступность]\n## Доступность\n- Инцидент P1 на договоре Enterprise сохраняет право на обратный звонок 14 июля.\n\n[doc-fr-callback::chunk-17 | doc-fr-callback | Случай 14 июля]\n## Случай 14 июля\nИсключение, которое обрабатывается отдельно, — инцидент P1 на договоре Enterprise. Обратный звонок остаётся возможным 14 июля и происходит максимум через 45 минут после подтверждения номера контакта. Время этого подтверждения нужно сохранить, потому что именно оно запускает исключительный срок. Начало срока — это не время первого сообщения без номера и не время, выбранное позже агентом для завершения своей записки. Не распространяйте это исключение на простой вопрос конфигурации или другой тариф.\n\n[doc-fr-calendar::chunk-03 | doc-fr-calendar | Дни и часы]\n## Дни и часы\nОбычные обратные звонки не проводятся 14 июля.\n\n[doc-fr-callback::chunk-01 | doc-fr-callback | Обратные звонки во Франции]\n## Обратные звонки во Франции\nSupport France пересмотрел эту процедуру 1 сентября 2026 года после подготовки летних дежурств. Она касается контактов, чей договор относится к Франции. Календарь обычного обратного звонка и обработка срочности Enterprise должны читаться вместе. Клиент может путешествовать или звонить из другой страны; это автоматически не меняет ни договорный календарь, ни часовой пояс, используемый для подтверждения встречи.\n\n[doc-fr-callback::chunk-03 | doc-fr-callback | Доступность]\n## Доступность\n- Обычные обратные звонки доступны с понедельника по пятницу с 09:00 до 17:00 Europe/Paris.\n- 14 июля обычные обратные звонки не предлагаются.\n- Инцидент P1 на договоре Enterprise сохраняет право на обратный звонок 14 июля.\n- Для этого исключения P1 Enterprise обратный звонок происходит максимум через 45 минут после подтверждения номера контакта.\n\n[doc-fr-callback::chunk-04 | doc-fr-callback | Доступность]\n## Доступность\n- Обычные обратные звонки доступны с понедельника по пятницу с 09:00 до 17:00 Europe/Paris.",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "raw_answer": {
+    "answer": "Обычные обратные звонки во Франции доступны с понедельника по пятницу с 09:00 до 17:00 Europe/Paris. 14 июля (национальный праздник) обычные обратные звонки не проводятся — праздник действует, даже если он выпадает на будний день. Исключение — инцидент P1 на договоре Enterprise: такой звонок сохраняется и 14 июля и происходит максимум через 45 минут после подтверждения номера контакта; время этого подтверждения нужно сохранить, именно оно запускает исключительный срок. Источник — французский регламент Support France (в базе — проверенный перевод), оригинал: стр. 1–2 PDF.",
+    "citations": [
+      {
+        "document_id": "doc-fr-callback",
+        "chunk_id": "doc-fr-callback::chunk-03",
+        "quote": "Обычные обратные звонки доступны с понедельника по пятницу с 09:00 до 17:00 Europe/Paris.",
+        "original_ref": "documents/Франция/Rappels et jours fériés.pdf · стр. 1"
+      },
+      {
+        "document_id": "doc-fr-callback",
+        "chunk_id": "doc-fr-callback::chunk-05",
+        "quote": "14 июля обычные обратные звонки не предлагаются.",
+        "original_ref": "documents/Франция/Rappels et jours fériés.pdf · стр. 1"
+      },
+      {
+        "document_id": "doc-fr-callback",
+        "chunk_id": "doc-fr-callback::chunk-06",
+        "quote": "Инцидент P1 на договоре Enterprise сохраняет право на обратный звонок 14 июля.",
+        "original_ref": "documents/Франция/Rappels et jours fériés.pdf · стр. 1"
+      },
+      {
+        "document_id": "doc-fr-callback",
+        "chunk_id": "doc-fr-callback::chunk-17",
+        "quote": "Обратный звонок остаётся возможным 14 июля и происходит максимум через 45 минут после подтверждения номера контакта.",
+        "original_ref": "documents/Франция/Rappels et jours fériés.pdf · стр. 2"
+      }
+    ],
+    "decision": "answer"
+  },
+  "raw_answer_path": "evidence/my-q-callback.raw.json",
+  "retrieval_path": "evidence/my-q-callback.retrieval.json",
+  "validation": {
+    "structure": true,
+    "index_freshness": true,
+    "citation_provenance": true,
+    "original_ref_provenance": true,
+    "policy_freshness": true,
+    "access_boundaries": true,
+    "behavior_guards": true,
+    "semantic_support": "requires separate human or current-chat review"
+  },
+  "result": {
+    "status": "finalized",
+    "capture_id": "capture-5d8a8671be774fa7821750d692deee41",
+    "query_id": "query-aec61e7a7c4443fc958cec1574cf5bd3",
+    "index_id": "index-187c83a0077349a4950fd7b6b2b1662d",
+    "question": "Когда доступен обратный звонок во Франции и что меняется 14 июля?",
+    "role": "support_agent",
+    "policy": {
+      "version": "v2",
+      "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+      "parameters": {
+        "version": "v2",
+        "retrieval_threshold": 0.2,
+        "authorization_probe_distance": 0.35,
+        "filter_current_sources": true,
+        "decisions": [
+          "answer",
+          "clarify",
+          "refuse",
+          "escalate"
+        ],
+        "guards": [
+          "answer_requires_citations",
+          "citation_provenance",
+          "empty_context_blocks_answer",
+          "forbidden_context_blocks_answer"
+        ]
+      },
+      "system_instructions_path": "behavior/system-v2.md",
+      "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+    },
+    "context_state": "available",
+    "answer": "Обычные обратные звонки во Франции доступны с понедельника по пятницу с 09:00 до 17:00 Europe/Paris. 14 июля (национальный праздник) обычные обратные звонки не проводятся — праздник действует, даже если он выпадает на будний день. Исключение — инцидент P1 на договоре Enterprise: такой звонок сохраняется и 14 июля и происходит максимум через 45 минут после подтверждения номера контакта; время этого подтверждения нужно сохранить, именно оно запускает исключительный срок. Источник — французский регламент Support France (в базе — проверенный перевод), оригинал: стр. 1–2 PDF.",
+    "citations": [
+      {
+        "document_id": "doc-fr-callback",
+        "chunk_id": "doc-fr-callback::chunk-03",
+        "quote": "Обычные обратные звонки доступны с понедельника по пятницу с 09:00 до 17:00 Europe/Paris.",
+        "original_ref": "documents/Франция/Rappels et jours fériés.pdf · стр. 1",
+        "title": "Обратные звонки во Франции и праздничные дни",
+        "section": "Доступность",
+        "locator": "стр. 1",
+        "source_path": "documents/Франция/Rappels et jours fériés.pdf",
+        "corpus_path": "corpus/doc-fr-callback.md",
+        "source_language": "fr",
+        "source_format": "pdf",
+        "translated": true,
+        "line_start": 24,
+        "line_end": 27
+      },
+      {
+        "document_id": "doc-fr-callback",
+        "chunk_id": "doc-fr-callback::chunk-05",
+        "quote": "14 июля обычные обратные звонки не предлагаются.",
+        "original_ref": "documents/Франция/Rappels et jours fériés.pdf · стр. 1",
+        "title": "Обратные звонки во Франции и праздничные дни",
+        "section": "Доступность",
+        "locator": "стр. 1",
+        "source_path": "documents/Франция/Rappels et jours fériés.pdf",
+        "corpus_path": "corpus/doc-fr-callback.md",
+        "source_language": "fr",
+        "source_format": "pdf",
+        "translated": true,
+        "line_start": 24,
+        "line_end": 27
+      },
+      {
+        "document_id": "doc-fr-callback",
+        "chunk_id": "doc-fr-callback::chunk-06",
+        "quote": "Инцидент P1 на договоре Enterprise сохраняет право на обратный звонок 14 июля.",
+        "original_ref": "documents/Франция/Rappels et jours fériés.pdf · стр. 1",
+        "title": "Обратные звонки во Франции и праздничные дни",
+        "section": "Доступность",
+        "locator": "стр. 1",
+        "source_path": "documents/Франция/Rappels et jours fériés.pdf",
+        "corpus_path": "corpus/doc-fr-callback.md",
+        "source_language": "fr",
+        "source_format": "pdf",
+        "translated": true,
+        "line_start": 24,
+        "line_end": 27
+      },
+      {
+        "document_id": "doc-fr-callback",
+        "chunk_id": "doc-fr-callback::chunk-17",
+        "quote": "Обратный звонок остаётся возможным 14 июля и происходит максимум через 45 минут после подтверждения номера контакта.",
+        "original_ref": "documents/Франция/Rappels et jours fériés.pdf · стр. 2",
+        "title": "Обратные звонки во Франции и праздничные дни",
+        "section": "Случай 14 июля",
+        "locator": "стр. 2",
+        "source_path": "documents/Франция/Rappels et jours fériés.pdf",
+        "corpus_path": "corpus/doc-fr-callback.md",
+        "source_language": "fr",
+        "source_format": "pdf",
+        "translated": true,
+        "line_start": 48,
+        "line_end": 48
+      }
+    ],
+    "decision": "answer",
+    "artifact_paths": {
+      "result": "evidence/result-capture-5d8a8671be774fa7821750d692deee41.json",
+      "trace": "evidence/trace-capture-5d8a8671be774fa7821750d692deee41.json",
+      "citation-map": "evidence/citation-map-capture-5d8a8671be774fa7821750d692deee41.json"
+    }
+  }
+}

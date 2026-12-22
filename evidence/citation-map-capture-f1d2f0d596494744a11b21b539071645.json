@@ -1,0 +1,56 @@
+{
+  "capture_id": "capture-f1d2f0d596494744a11b21b539071645",
+  "index_id": "index-187c83a0077349a4950fd7b6b2b1662d",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "mappings": [
+    {
+      "citation_number": 1,
+      "citation": {
+        "document_id": "doc-response-targets",
+        "chunk_id": "doc-response-targets::chunk-02",
+        "quote": "Цель первого ответа не обещает срока восстановления.",
+        "original_ref": "documents/Клиентский сервис/response targets final.xlsx · лист «Targets», строка 3"
+      },
+      "hit_rank": 1,
+      "chunk_id": "doc-response-targets::chunk-02",
+      "document_id": "doc-response-targets",
+      "title": "Цели первого ответа поддержки",
+      "section": "Введение",
+      "locator": "лист «Targets», строка 3",
+      "source_path": "documents/Клиентский сервис/response targets final.xlsx",
+      "corpus_path": "corpus/doc-response-targets.md",
+      "source_language": "en",
+      "source_format": "xlsx",
+      "translated": true,
+      "line_start": 19,
+      "line_end": 19,
+      "document_sha256": "7604f208ca23ac8dea055c2c4b505dfd4ba1fbf8d37158409d2135137ca88384",
+      "original_sha256": "1e944f5e57f0ff463bd9ad37560fb4f7da6f2db7f39314b1047d467e0110ac77",
+      "chunk_sha256": "76e9069871085eb27df402bc2751a30d6a2faacca3186383e30710a71a0e1fb8"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "status": "finalized",
+  "capture_id": "capture-db09d5f7c2c445449f2b777262b48393",
+  "query_id": "query-a6a9d51e66e24f8fb9f0bcb1975e5262",
+  "index_id": "index-62287028bc0740239d8e6ecce80487f8",
+  "question": "По какому расписанию повторяется доставка вебхука и когда приостанавливается подписка?",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "context_state": "available",
+  "answer": "Повторная доставка вебхука выполняется по расписанию: попытки на 0, 1, 5, 15, 60 и 240 минутах от первой отправки (всего шесть попыток). После шестой неудачной попытки событие переходит в состояние dead_letter. Подписка приостанавливается, когда накапливаются три события dead_letter за час; возобновляет её администратор после успешного теста HTTP 2xx. Источник — французская таблица повторов (перевод), расписание и правила — в строках исходного CSV.",
+  "citations": [
+    {
+      "document_id": "doc-webhooks",
+      "chunk_id": "doc-webhooks::chunk-01",
+      "quote": "Тип: расписание | Этап или доставка: Попытка 2 | Минуты от первой отправки: 1 | Наблюдение: Повторная отправка через 1 минуту.",
+      "original_ref": "documents/Выгрузки/webhooks-reprises.csv · строки 2–7",
+      "title": "Расписание повторной доставки вебхуков",
+      "section": "Таблица: webhooks-reprises",
+      "locator": "строки 2–7",
+      "source_path": "documents/Выгрузки/webhooks-reprises.csv",
+      "corpus_path": "corpus/doc-webhooks.md",
+      "source_language": "fr",
+      "source_format": "csv",
+      "translated": true,
+      "line_start": 18,
+      "line_end": 23
+    },
+    {
+      "document_id": "doc-webhooks",
+      "chunk_id": "doc-webhooks::chunk-01",
+      "quote": "Тип: расписание | Этап или доставка: Попытка 6 | Минуты от первой отправки: 240 | Наблюдение: Последняя отправка через 240 минут.",
+      "original_ref": "documents/Выгрузки/webhooks-reprises.csv · строки 2–7",
+      "title": "Расписание повторной доставки вебхуков",
+      "section": "Таблица: webhooks-reprises",
+      "locator": "строки 2–7",
+      "source_path": "documents/Выгрузки/webhooks-reprises.csv",
+      "corpus_path": "corpus/doc-webhooks.md",
+      "source_language": "fr",
+      "source_format": "csv",
+      "translated": true,
+      "line_start": 18,
+      "line_end": 23
+    },
+    {
+      "document_id": "doc-webhooks",
+      "chunk_id": "doc-webhooks::chunk-02",
+      "quote": "После шестой неудачной попытки событие переходит в состояние dead_letter.",
+      "original_ref": "documents/Выгрузки/webhooks-reprises.csv · строки 8–12",
+      "title": "Расписание повторной доставки вебхуков",
+      "section": "Таблица: webhooks-reprises",
+      "locator": "строки 8–12",
+      "source_path": "documents/Выгрузки/webhooks-reprises.csv",
+      "corpus_path": "corpus/doc-webhooks.md",
+      "source_language": "fr",
+      "source_format": "csv",
+      "translated": true,
+      "line_start": 26,
+      "line_end": 30
+    },
+    {
+      "document_id": "doc-webhooks",
+      "chunk_id": "doc-webhooks::chunk-02",
+      "quote": "Три события dead_letter за час приостанавливают подписку.",
+      "original_ref": "documents/Выгрузки/webhooks-reprises.csv · строки 8–12",
+      "title": "Расписание повторной доставки вебхуков",
+      "section": "Таблица: webhooks-reprises",
+      "locator": "строки 8–12",
+      "source_path": "documents/Выгрузки/webhooks-reprises.csv",
+      "corpus_path": "corpus/doc-webhooks.md",
+      "source_language": "fr",
+      "source_format": "csv",
+      "translated": true,
+      "line_start": 26,
+      "line_end": 30
+    },
+    {
+      "document_id": "doc-webhooks",
+      "chunk_id": "doc-webhooks::chunk-02",
+      "quote": "Администратор реактивирует подписку после теста HTTP 2xx.",
+      "original_ref": "documents/Выгрузки/webhooks-reprises.csv · строки 8–12",
+      "title": "Расписание повторной доставки вебхуков",
+      "section": "Таблица: webhooks-reprises",
+      "locator": "строки 8–12",
+      "source_path": "documents/Выгрузки/webhooks-reprises.csv",
+      "corpus_path": "corpus/doc-webhooks.md",
+      "source_language": "fr",
+      "source_format": "csv",
+      "translated": true,
+      "line_start": 26,
+      "line_end": 30
+    }
+  ],
+  "decision": "answer",
+  "artifact_paths": {
+    "result": "evidence/result-capture-db09d5f7c2c445449f2b777262b48393.json",
+    "trace": "evidence/trace-capture-db09d5f7c2c445449f2b777262b48393.json",
+    "citation-map": "evidence/citation-map-capture-db09d5f7c2c445449f2b777262b48393.json"
+  }
+}

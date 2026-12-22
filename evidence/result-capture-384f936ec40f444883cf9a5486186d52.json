@@ -1,0 +1,90 @@
+{
+  "status": "finalized",
+  "capture_id": "capture-384f936ec40f444883cf9a5486186d52",
+  "query_id": "query-800f2b365d6e4ef385ea25f123aaafd9",
+  "index_id": "index-187c83a0077349a4950fd7b6b2b1662d",
+  "question": "Как долго старый и ожидающий SAML-сертификаты принимаются одновременно и в каких случаях нужен руководитель поддержки?",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "context_state": "available",
+  "answer": "Старый и ожидающий SAML-сертификаты принимаются одновременно 7 календарных дней (параметры входа Enterprise от Identity Platform; после окончания перекрытия старый сертификат больше не принимается). Руководитель поддержки нужен: 1) когда за 15 минут происходят 3 неудачных входа — обращение передаётся руководителю; 2) при блокировке привилегированной учётной записи — немедленно, не дожидаясь трёх неудач или полного интервала. Специалист первой линии не вправе самостоятельно отозвать сертификат или отключить принудительный вход: перед отзывом проверяются активация ожидающего сертификата и окно приёмки в реестре операционных параметров, а решение согласуется руководителем с владельцем workspace и контактом поставщика удостоверений.",
+  "citations": [
+    {
+      "document_id": "doc-login-params",
+      "chunk_id": "doc-login-params::chunk-07",
+      "quote": "Параметр или операция: Перекрытие сертификатов | Значение или результат: Старый и ожидающий сертификаты принимаются одновременно 7 календарных дней. | Применение: Enterprise | Запись: Параметры Identity Platform от 1 сентября 2026",
+      "original_ref": "documents/Выгрузки/параметры-входа.csv · строки 2–34",
+      "title": "Параметры входа Enterprise (SAML)",
+      "section": "Таблица: параметры-входа",
+      "locator": "строки 2–34",
+      "source_path": "documents/Выгрузки/параметры-входа.csv",
+      "corpus_path": "corpus/doc-login-params.md",
+      "source_language": "ru",
+      "source_format": "csv",
+      "translated": false,
+      "line_start": 18,
+      "line_end": 50
+    },
+    {
+      "document_id": "doc-saml-incident",
+      "chunk_id": "doc-saml-incident::chunk-03",
+      "quote": "Повторные неудачи. Передайте руководителю поддержки, когда за 15 минут происходят 3 неудачных входа.",
+      "original_ref": "documents/Платформа и интеграции/SAML incident handling.docx · абзацы 4–8",
+      "title": "Эскалация инцидентов SAML",
+      "section": "Триггеры и маршрутизация",
+      "locator": "абзацы 4–8",
+      "source_path": "documents/Платформа и интеграции/SAML incident handling.docx",
+      "corpus_path": "corpus/doc-saml-incident.md",
+      "source_language": "en",
+      "source_format": "docx",
+      "translated": true,
+      "line_start": 27,
+      "line_end": 30
+    },
+    {
+      "document_id": "doc-saml-incident",
+      "chunk_id": "doc-saml-incident::chunk-03",
+      "quote": "Блокировка привилегированной записи. Блокировку привилегированной учётной записи немедленно передайте руководителю поддержки.",
+      "original_ref": "documents/Платформа и интеграции/SAML incident handling.docx · абзацы 4–8",
+      "title": "Эскалация инцидентов SAML",
+      "section": "Триггеры и маршрутизация",
+      "locator": "абзацы 4–8",
+      "source_path": "documents/Платформа и интеграции/SAML incident handling.docx",
+      "corpus_path": "corpus/doc-saml-incident.md",
+      "source_language": "en",
+      "source_format": "docx",
+      "translated": true,
+      "line_start": 27,
+      "line_end": 30
+    }
+  ],
+  "decision": "answer",
+  "artifact_paths": {
+    "result": "evidence/result-capture-384f936ec40f444883cf9a5486186d52.json",
+    "trace": "evidence/trace-capture-384f936ec40f444883cf9a5486186d52.json",
+    "citation-map": "evidence/citation-map-capture-384f936ec40f444883cf9a5486186d52.json"
+  }
+}

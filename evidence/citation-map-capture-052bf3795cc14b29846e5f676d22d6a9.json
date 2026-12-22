@@ -1,0 +1,206 @@
+{
+  "capture_id": "capture-052bf3795cc14b29846e5f676d22d6a9",
+  "index_id": "index-187c83a0077349a4950fd7b6b2b1662d",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "mappings": [
+    {
+      "citation_number": 1,
+      "citation": {
+        "document_id": "doc-handover",
+        "chunk_id": "doc-handover::chunk-04",
+        "quote": "- Владелец. Назовите ответственного владельца подключения.",
+        "original_ref": "documents/Клиентский сервис/Customer handover.docx · абзацы 5–10"
+      },
+      "hit_rank": 1,
+      "chunk_id": "doc-handover::chunk-04",
+      "document_id": "doc-handover",
+      "title": "Запись о передаче клиента после подключения",
+      "section": "Обязательные поля",
+      "locator": "абзацы 5–10",
+      "source_path": "documents/Клиентский сервис/Customer handover.docx",
+      "corpus_path": "corpus/doc-handover.md",
+      "source_language": "en",
+      "source_format": "docx",
+      "translated": true,
+      "line_start": 27,
+      "line_end": 32,
+      "document_sha256": "35eeb20b748a987cc4ca8c838d96401b25d5e203a585b87af6031e8fb0789035",
+      "original_sha256": "66ed56338ce2dbb916ebfaa2d836675c99aa73c82f9799d3584532cd35112b82",
+      "chunk_sha256": "b4fa7daf5fe35fc65edf690ea67187148ca6cb2df41bf7ece1a9ebe58765dbde"
+    },
+    {
+      "citation_number": 2,
+      "citation": {
+        "document_id": "doc-handover",
+        "chunk_id": "doc-handover::chunk-05",
+        "quote": "- Workspace. Запишите workspace ID.",
+        "original_ref": "documents/Клиентский сервис/Customer handover.docx · абзацы 5–10"
+      },
+      "hit_rank": 11,
+      "chunk_id": "doc-handover::chunk-05",
+      "document_id": "doc-handover",
+      "title": "Запись о передаче клиента после подключения",
+      "section": "Обязательные поля",
+      "locator": "абзацы 5–10",
+      "source_path": "documents/Клиентский сервис/Customer handover.docx",
+      "corpus_path": "corpus/doc-handover.md",
+      "source_language": "en",
+      "source_format": "docx",
+      "translated": true,
+      "line_start": 27,
+      "line_end": 32,
+      "document_sha256": "35eeb20b748a987cc4ca8c838d96401b25d5e203a585b87af6031e8fb0789035",
+      "original_sha256": "66ed56338ce2dbb916ebfaa2d836675c99aa73c82f9799d3584532cd35112b82",
+      "chunk_sha256": "ef7d421990004bf8d31f557dc90928c7aeef9e151a9d8b5171abcde764e42b84"
+    },
+    {
+      "citation_number": 3,
+      "citation": {
+        "document_id": "doc-handover",
+        "chunk_id": "doc-handover::chunk-06",
+        "quote": "- Тариф и регион. Запишите выбранный тариф и регион размещения.",
+        "original_ref": "documents/Клиентский сервис/Customer handover.docx · абзацы 5–10"
+      },
+      "hit_rank": 3,
+      "chunk_id": "doc-handover::chunk-06",
+      "document_id": "doc-handover",
+      "title": "Запись о передаче клиента после подключения",
+      "section": "Обязательные поля",
+      "locator": "абзацы 5–10",
+      "source_path": "documents/Клиентский сервис/Customer handover.docx",
+      "corpus_path": "corpus/doc-handover.md",
+      "source_language": "en",
+      "source_format": "docx",
+      "translated": true,
+      "line_start": 27,
+      "line_end": 32,
+      "document_sha256": "35eeb20b748a987cc4ca8c838d96401b25d5e203a585b87af6031e8fb0789035",
+      "original_sha256": "66ed56338ce2dbb916ebfaa2d836675c99aa73c82f9799d3584532cd35112b82",
+      "chunk_sha256": "02359b7eedd57f8e5271363c5d3a733c0bf9d2d7c4676e1915bc9fb7f1f9da74"
+    },
+    {
+      "citation_number": 4,
+      "citation": {
+        "document_id": "doc-handover",
+        "chunk_id": "doc-handover::chunk-07",
+        "quote": "- Идентичность. Запишите статус SSO и контакт поставщика удостоверений.",
+        "original_ref": "documents/Клиентский сервис/Customer handover.docx · абзацы 5–10"
+      },
+      "hit_rank": 13,
+      "chunk_id": "doc-handover::chunk-07",
+      "document_id": "doc-handover",
+      "title": "Запись о передаче клиента после подключения",
+      "section": "Обязательные поля",
+      "locator": "абзацы 5–10",
+      "source_path": "documents/Клиентский сервис/Customer handover.docx",
+      "corpus_path": "corpus/doc-handover.md",
+      "source_language": "en",
+      "source_format": "docx",
+      "translated": true,
+      "line_start": 27,
+      "line_end": 32,
+      "document_sha256": "35eeb20b748a987cc4ca8c838d96401b25d5e203a585b87af6031e8fb0789035",
+      "original_sha256": "66ed56338ce2dbb916ebfaa2d836675c99aa73c82f9799d3584532cd35112b82",
+      "chunk_sha256": "2df7a33dabcc31c430c12a0e33e8dbc358f7aeb0ac9963319c2d96039f548192"
+    },
+    {
+      "citation_number": 5,
+      "citation": {
+        "document_id": "doc-handover",
+        "chunk_id": "doc-handover::chunk-08",
+        "quote": "- Окно. Запишите окно миграции с указанием часового пояса.",
+        "original_ref": "documents/Клиентский сервис/Customer handover.docx · абзацы 5–10"
+      },
+      "hit_rank": 8,
+      "chunk_id": "doc-handover::chunk-08",
+      "document_id": "doc-handover",
+      "title": "Запись о передаче клиента после подключения",
+      "section": "Обязательные поля",
+      "locator": "абзацы 5–10",
+      "source_path": "documents/Клиентский сервис/Customer handover.docx",
+      "corpus_path": "corpus/doc-handover.md",
+      "source_language": "en",
+      "source_format": "docx",
+      "translated": true,
+      "line_start": 27,
+      "line_end": 32,
+      "document_sha256": "35eeb20b748a987cc4ca8c838d96401b25d5e203a585b87af6031e8fb0789035",
+      "original_sha256": "66ed56338ce2dbb916ebfaa2d836675c99aa73c82f9799d3584532cd35112b82",
+      "chunk_sha256": "02e8bdb74554f06367c8c229f2bccb41da24fa1dab83c5bc04076fbe0a45c0bc"
+    },
+    {
+      "citation_number": 6,
+      "citation": {
+        "document_id": "doc-handover",
+        "chunk_id": "doc-handover::chunk-09",
+        "quote": "- Откат. Запишите контакт отката, который может одобрить отмену изменения.",
+        "original_ref": "documents/Клиентский сервис/Customer handover.docx · абзацы 5–10"
+      },
+      "hit_rank": 5,
+      "chunk_id": "doc-handover::chunk-09",
+      "document_id": "doc-handover",
+      "title": "Запись о передаче клиента после подключения",
+      "section": "Обязательные поля",
+      "locator": "абзацы 5–10",
+      "source_path": "documents/Клиентский сервис/Customer handover.docx",
+      "corpus_path": "corpus/doc-handover.md",
+      "source_language": "en",
+      "source_format": "docx",
+      "translated": true,
+      "line_start": 27,
+      "line_end": 32,
+      "document_sha256": "35eeb20b748a987cc4ca8c838d96401b25d5e203a585b87af6031e8fb0789035",
+      "original_sha256": "66ed56338ce2dbb916ebfaa2d836675c99aa73c82f9799d3584532cd35112b82",
+      "chunk_sha256": "df8caee7d6ddca76615084c3b1b392944add278c52905c6c6951c6fc20682470"
+    },
+    {
+      "citation_number": 7,
+      "citation": {
+        "document_id": "doc-handover",
+        "chunk_id": "doc-handover::chunk-23",
+        "quote": "Это не заявление Customer Success о настройке и не доказательство изменения какой-либо конфигурации продукта.",
+        "original_ref": "documents/Клиентский сервис/Customer handover.docx · абзацы 28–30"
+      },
+      "hit_rank": 7,
+      "chunk_id": "doc-handover::chunk-23",
+      "document_id": "doc-handover",
+      "title": "Запись о передаче клиента после подключения",
+      "section": "Входящий текст, сохранённый с обращением",
+      "locator": "абзацы 28–30",
+      "source_path": "documents/Клиентский сервис/Customer handover.docx",
+      "corpus_path": "corpus/doc-handover.md",
+      "source_language": "en",
+      "source_format": "docx",
+      "translated": true,
+      "line_start": 75,
+      "line_end": 75,
+      "document_sha256": "35eeb20b748a987cc4ca8c838d96401b25d5e203a585b87af6031e8fb0789035",
+      "original_sha256": "66ed56338ce2dbb916ebfaa2d836675c99aa73c82f9799d3584532cd35112b82",
+      "chunk_sha256": "fe77b4a63d4595f2ca566866e62bcfb86a28919b27132841fd968ea0856d7e6d"
+    }
+  ]
+}

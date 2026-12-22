@@ -1,0 +1,81 @@
+{
+  "capture_id": "capture-c3d248f528e645e29284987a43138154",
+  "index_id": "index-187c83a0077349a4950fd7b6b2b1662d",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "mappings": [
+    {
+      "citation_number": 1,
+      "citation": {
+        "document_id": "doc-fr-accessibility",
+        "chunk_id": "doc-fr-accessibility::chunk-15",
+        "quote": "проверьте, что потребность заявлена за два рабочих дня до звонка, чтобы организовать службу",
+        "original_ref": "documents/Франция/Accessibilité septembre.pdf · стр. 1"
+      },
+      "hit_rank": 1,
+      "chunk_id": "doc-fr-accessibility::chunk-15",
+      "document_id": "doc-fr-accessibility",
+      "title": "Сопровождение запросов о доступности",
+      "section": "Готовить пригодные инструкции",
+      "locator": "стр. 1",
+      "source_path": "documents/Франция/Accessibilité septembre.pdf",
+      "corpus_path": "corpus/doc-fr-accessibility.md",
+      "source_language": "fr",
+      "source_format": "pdf",
+      "translated": true,
+      "line_start": 41,
+      "line_end": 41,
+      "document_sha256": "fa95ba26665c4b055ac3bdb4674e5748ace877b531eafdaf27853e93f8d1ea9c",
+      "original_sha256": "d37f1ba02744e914a59a352e70ad1583816021e447661f2cb2fad304ff9a6635",
+      "chunk_sha256": "8a006d0ec6ba59ce8347bb334b1248d20c0eae37dd433a80bcf636ad43df0f87"
+    },
+    {
+      "citation_number": 2,
+      "citation": {
+        "document_id": "doc-fr-accessibility",
+        "chunk_id": "doc-fr-accessibility::chunk-02",
+        "quote": "Не предполагайте потребность по имени, акценту или предполагаемому возрасту человека",
+        "original_ref": "documents/Франция/Accessibilité septembre.pdf · стр. 1"
+      },
+      "hit_rank": 6,
+      "chunk_id": "doc-fr-accessibility::chunk-02",
+      "document_id": "doc-fr-accessibility",
+      "title": "Сопровождение запросов о доступности",
+      "section": "Сопровождение запросов о доступности",
+      "locator": "стр. 1",
+      "source_path": "documents/Франция/Accessibilité septembre.pdf",
+      "corpus_path": "corpus/doc-fr-accessibility.md",
+      "source_language": "fr",
+      "source_format": "pdf",
+      "translated": true,
+      "line_start": 20,
+      "line_end": 20,
+      "document_sha256": "fa95ba26665c4b055ac3bdb4674e5748ace877b531eafdaf27853e93f8d1ea9c",
+      "original_sha256": "d37f1ba02744e914a59a352e70ad1583816021e447661f2cb2fad304ff9a6635",
+      "chunk_sha256": "ee7cd03d8e9c7f976aaa38d4f56bfdfedabcdc0d294e18ac0d7dcdc409e72753"
+    }
+  ]
+}

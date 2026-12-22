@@ -1,0 +1,58 @@
+{
+  "status": "finalized",
+  "capture_id": "capture-1ee8ad669244491f9f490c35029abc8d",
+  "query_id": "query-b5fe162758b14a82afc4d9e9191f0c6f",
+  "index_id": "index-187c83a0077349a4950fd7b6b2b1662d",
+  "question": "Сколько строк разрешает текущий CSV-экспорт на Team?",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "context_state": "available",
+  "answer": "Текущий CSV-экспорт карточек на тарифе Team включает до 100000 строк данных на одно задание (Starter — до 20000, Enterprise — до 500000). Строка с названиями столбцов в лимит не входит; разделение результата на несколько файлов не создаёт новых квот. Действующий порядок Data Portability; инструкция 2025 года с меньшими значениями заменена.",
+  "citations": [
+    {
+      "document_id": "doc-card-export",
+      "chunk_id": "doc-card-export::chunk-03",
+      "quote": "На Starter одно задание включает до 20000 строк данных. На Team — до 100000, на Enterprise — до 500000. Строка с названиями столбцов в этот лимит не входит.",
+      "original_ref": "documents/Платформа и интеграции/Выгрузка карточек.md · строка 9",
+      "title": "Как договориться о большой выгрузке карточек",
+      "section": "Договориться об объёме",
+      "locator": "строка 9",
+      "source_path": "documents/Платформа и интеграции/Выгрузка карточек.md",
+      "corpus_path": "corpus/doc-card-export.md",
+      "source_language": "ru",
+      "source_format": "md",
+      "translated": false,
+      "line_start": 28,
+      "line_end": 28
+    }
+  ],
+  "decision": "answer",
+  "artifact_paths": {
+    "result": "evidence/result-capture-1ee8ad669244491f9f490c35029abc8d.json",
+    "trace": "evidence/trace-capture-1ee8ad669244491f9f490c35029abc8d.json",
+    "citation-map": "evidence/citation-map-capture-1ee8ad669244491f9f490c35029abc8d.json"
+  }
+}

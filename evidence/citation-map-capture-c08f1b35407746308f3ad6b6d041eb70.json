@@ -1,0 +1,81 @@
+{
+  "capture_id": "capture-c08f1b35407746308f3ad6b6d041eb70",
+  "index_id": "index-62287028bc0740239d8e6ecce80487f8",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "mappings": [
+    {
+      "citation_number": 1,
+      "citation": {
+        "document_id": "doc-owner-transfer",
+        "chunk_id": "doc-owner-transfer::chunk-16",
+        "quote": "Получатель должен уже быть действующим участником с подтверждённым email, а у обеих сторон должна быть включена MFA. Если будущий владелец ещё не приглашён, сначала завершают обычное приглашение и проверяют его учётную запись.",
+        "original_ref": "documents/Платформа и интеграции/Передача владельца копия.docx · абзац 16"
+      },
+      "hit_rank": 3,
+      "chunk_id": "doc-owner-transfer::chunk-16",
+      "document_id": "doc-owner-transfer",
+      "title": "Передача владения workspace",
+      "section": "Введение",
+      "locator": "абзац 16",
+      "source_path": "documents/Платформа и интеграции/Передача владельца копия.docx",
+      "corpus_path": "corpus/doc-owner-transfer.md",
+      "source_language": "ru",
+      "source_format": "docx",
+      "translated": false,
+      "line_start": 61,
+      "line_end": 61,
+      "document_sha256": "0ff12d3eebb4cd77ad795476319a736018ceb927a4ef188bec7b411f3b8f4c21",
+      "original_sha256": "dd866b868a25fe5d3027c22c2490491f1880cd77a36c9aa9afccd330b39fdb68",
+      "chunk_sha256": "2d28e89f5f02455e4338eee6984b46d21af9379979b8a94b009e734cc47167a2"
+    },
+    {
+      "citation_number": 2,
+      "citation": {
+        "document_id": "doc-owner-transfer",
+        "chunk_id": "doc-owner-transfer::chunk-22",
+        "quote": "До принятия менеджером роль владельца не считали изменённой. После принятия сверили новое состояние ролей и записанное в аудите время вместе с двумя actor ID.",
+        "original_ref": "documents/Платформа и интеграции/Передача владельца копия.docx · абзац 22"
+      },
+      "hit_rank": 1,
+      "chunk_id": "doc-owner-transfer::chunk-22",
+      "document_id": "doc-owner-transfer",
+      "title": "Передача владения workspace",
+      "section": "Введение",
+      "locator": "абзац 22",
+      "source_path": "documents/Платформа и интеграции/Передача владельца копия.docx",
+      "corpus_path": "corpus/doc-owner-transfer.md",
+      "source_language": "ru",
+      "source_format": "docx",
+      "translated": false,
+      "line_start": 79,
+      "line_end": 79,
+      "document_sha256": "0ff12d3eebb4cd77ad795476319a736018ceb927a4ef188bec7b411f3b8f4c21",
+      "original_sha256": "dd866b868a25fe5d3027c22c2490491f1880cd77a36c9aa9afccd330b39fdb68",
+      "chunk_sha256": "ad4e8a1401645fe4d75d330c3b5e869e1c4b1e49e6358c73ed2e5c36d81d0e01"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "status": "retrieval_only",
+  "query_id": "query-2ed1d505cfd245938939ca535d55a7e2",
+  "index_id": "index-187c83a0077349a4950fd7b6b2b1662d",
+  "question": "Как согласуется возврат оплаты с клиентом?",
+  "top_k": 16,
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "context_state": "forbidden",
+  "filtering": {
+    "authorized_candidates": 16,
+    "distance_rejected": 0,
+    "context_withheld": 16,
+    "kept": 0,
+    "authorization_blocked": true
+  },
+  "search_execution": {
+    "mode": "fresh_search",
+    "cache_enabled": false,
+    "cache_key": null,
+    "cache_path": null,
+    "origin_query_id": "query-2ed1d505cfd245938939ca535d55a7e2",
+    "saved_at": null,
+    "search_elapsed_ms": 4007.386
+  },
+  "hits": [],
+  "context": "",
+  "context_chunk_ids": [],
+  "retrieval_trace_path": "evidence/retrieval-trace-query-2ed1d505cfd245938939ca535d55a7e2.json"
+}

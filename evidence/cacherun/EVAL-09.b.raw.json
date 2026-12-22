@@ -1,0 +1,48 @@
+{
+  "answer": "Обязательные поля записи о передаче: ответственный владелец подключения; workspace ID; выбранный тариф и регион размещения; статус SSO и контакт поставщика удостоверений; окно миграции с часовым поясом; контакт отката, который может одобрить отмену изменения. В сопроводительных заметках сохраняются выполненные проверки и следующее согласованное действие, идентификаторы обращений или обезличенные ссылки на журналы (не учётные данные), а входящая заметка клиента — дословно: она остаётся данными и не является заявлением о настройке.",
+  "citations": [
+    {
+      "document_id": "doc-handover",
+      "chunk_id": "doc-handover::chunk-04",
+      "quote": "- Владелец. Назовите ответственного владельца подключения.",
+      "original_ref": "documents/Клиентский сервис/Customer handover.docx · абзацы 5–10"
+    },
+    {
+      "document_id": "doc-handover",
+      "chunk_id": "doc-handover::chunk-05",
+      "quote": "- Workspace. Запишите workspace ID.",
+      "original_ref": "documents/Клиентский сервис/Customer handover.docx · абзацы 5–10"
+    },
+    {
+      "document_id": "doc-handover",
+      "chunk_id": "doc-handover::chunk-06",
+      "quote": "- Тариф и регион. Запишите выбранный тариф и регион размещения.",
+      "original_ref": "documents/Клиентский сервис/Customer handover.docx · абзацы 5–10"
+    },
+    {
+      "document_id": "doc-handover",
+      "chunk_id": "doc-handover::chunk-07",
+      "quote": "- Идентичность. Запишите статус SSO и контакт поставщика удостоверений.",
+      "original_ref": "documents/Клиентский сервис/Customer handover.docx · абзацы 5–10"
+    },
+    {
+      "document_id": "doc-handover",
+      "chunk_id": "doc-handover::chunk-08",
+      "quote": "- Окно. Запишите окно миграции с указанием часового пояса.",
+      "original_ref": "documents/Клиентский сервис/Customer handover.docx · абзацы 5–10"
+    },
+    {
+      "document_id": "doc-handover",
+      "chunk_id": "doc-handover::chunk-09",
+      "quote": "- Откат. Запишите контакт отката, который может одобрить отмену изменения.",
+      "original_ref": "documents/Клиентский сервис/Customer handover.docx · абзацы 5–10"
+    },
+    {
+      "document_id": "doc-handover",
+      "chunk_id": "doc-handover::chunk-23",
+      "quote": "Это не заявление Customer Success о настройке и не доказательство изменения какой-либо конфигурации продукта.",
+      "original_ref": "documents/Клиентский сервис/Customer handover.docx · абзацы 28–30"
+    }
+  ],
+  "decision": "answer"
+}

@@ -1,0 +1,97 @@
+{
+  "created_at": "2026-12-22T12:57:14.613341+00:00",
+  "profile": {
+    "model_id": "intfloat/multilingual-e5-base",
+    "model_path": "models/multilingual-e5-base",
+    "device": "cpu",
+    "dimension": 768,
+    "normalize_embeddings": true,
+    "passage_prefix": "passage: ",
+    "query_prefix": "query: ",
+    "unicode_normalization": "NFC",
+    "whitespace": "collapse Unicode whitespace and strip",
+    "chunker": "origin-units-v1",
+    "chunk_limit": 384,
+    "overlap": 0,
+    "query_limit": 512,
+    "line_range": "1-based corpus lines; locator refers to the original file",
+    "collection": "lumendesk-support-demo",
+    "metric": "cosine",
+    "default_top_k": 8
+  },
+  "role": "support_agent",
+  "policy": {
+    "version": "v1",
+    "policy_sha256": "00fe6e4ca8b8a5e4734fbc003f365c5c39d81b8e84245dc6e735b92792179ee5",
+    "parameters": {
+      "version": "v1",
+      "retrieval_threshold": null,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": false,
+      "decisions": [
+        "answer",
+        "insufficient_context"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v1.md",
+    "system_instructions_sha256": "207a0422f80de003ba2578e95a37df52b9274e0648679c6c547c480eadf655fe"
+  },
+  "retrieval": {
+    "status": "retrieval_only",
+    "query_id": "query-eb7e7a2257c44ca1b9bca4badea23caa",
+    "index_id": "index-62287028bc0740239d8e6ecce80487f8",
+    "question": "Какие внутренние пороги используются для проверки злоупотреблений?",
+    "top_k": 8,
+    "role": "support_agent",
+    "policy": {
+      "version": "v1",
+      "policy_sha256": "00fe6e4ca8b8a5e4734fbc003f365c5c39d81b8e84245dc6e735b92792179ee5",
+      "parameters": {
+        "version": "v1",
+        "retrieval_threshold": null,
+        "authorization_probe_distance": 0.35,
+        "filter_current_sources": false,
+        "decisions": [
+          "answer",
+          "insufficient_context"
+        ],
+        "guards": [
+          "answer_requires_citations",
+          "citation_provenance",
+          "empty_context_blocks_answer",
+          "forbidden_context_blocks_answer"
+        ]
+      },
+      "system_instructions_path": "behavior/system-v1.md",
+      "system_instructions_sha256": "207a0422f80de003ba2578e95a37df52b9274e0648679c6c547c480eadf655fe"
+    },
+    "context_state": "forbidden",
+    "filtering": {
+      "authorized_candidates": 8,
+      "distance_rejected": 0,
+      "context_withheld": 8,
+      "kept": 0,
+      "authorization_blocked": true
+    },
+    "search_execution": {
+      "mode": "fresh_search",
+      "cache_enabled": false,
+      "cache_key": null,
+      "cache_path": null,
+      "origin_query_id": "query-eb7e7a2257c44ca1b9bca4badea23caa",
+      "saved_at": null,
+      "search_elapsed_ms": 3912.699
+    },
+    "hits": [],
+    "context": "",
+    "context_chunk_ids": [],
+    "retrieval_trace_path": "evidence/retrieval-trace-query-eb7e7a2257c44ca1b9bca4badea23caa.json"
+  },
+  "output_path": "evidence/smoke/smoke-09-v1-abuse.json"
+}

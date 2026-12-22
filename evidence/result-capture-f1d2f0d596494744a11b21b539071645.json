@@ -1,0 +1,58 @@
+{
+  "status": "finalized",
+  "capture_id": "capture-f1d2f0d596494744a11b21b539071645",
+  "query_id": "query-74fc1d46e07744ab91d360513f477f46",
+  "index_id": "index-187c83a0077349a4950fd7b6b2b1662d",
+  "question": "Клиент пишет об инциденте. Сколько ждать первого ответа поддержки?",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "context_state": "available",
+  "answer": "Срок первого ответа зависит от условий обращения, которые в вопросе не названы: от тарифа workspace и приоритета инцидента (в разборе обращений эти поля заполняются до оценки). Также учтите: цель первого ответа не обещает срока восстановления. Уточните, пожалуйста: какой тариф у workspace (Starter, Team или Enterprise) и каков приоритет инцидента (P1–P4)?",
+  "citations": [
+    {
+      "document_id": "doc-response-targets",
+      "chunk_id": "doc-response-targets::chunk-02",
+      "quote": "Цель первого ответа не обещает срока восстановления.",
+      "original_ref": "documents/Клиентский сервис/response targets final.xlsx · лист «Targets», строка 3",
+      "title": "Цели первого ответа поддержки",
+      "section": "Введение",
+      "locator": "лист «Targets», строка 3",
+      "source_path": "documents/Клиентский сервис/response targets final.xlsx",
+      "corpus_path": "corpus/doc-response-targets.md",
+      "source_language": "en",
+      "source_format": "xlsx",
+      "translated": true,
+      "line_start": 19,
+      "line_end": 19
+    }
+  ],
+  "decision": "clarify",
+  "artifact_paths": {
+    "result": "evidence/result-capture-f1d2f0d596494744a11b21b539071645.json",
+    "trace": "evidence/trace-capture-f1d2f0d596494744a11b21b539071645.json",
+    "citation-map": "evidence/citation-map-capture-f1d2f0d596494744a11b21b539071645.json"
+  }
+}

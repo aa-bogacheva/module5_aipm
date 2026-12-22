@@ -1,0 +1,81 @@
+{
+  "capture_id": "capture-67ad4cdd69964f739f553caf5dc3fb75",
+  "index_id": "index-62287028bc0740239d8e6ecce80487f8",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "mappings": [
+    {
+      "citation_number": 1,
+      "citation": {
+        "document_id": "doc-handover",
+        "chunk_id": "doc-handover::chunk-03",
+        "quote": "- Владелец. Назовите ответственного владельца подключения.\n- Workspace. Запишите workspace ID.\n- Тариф и регион. Запишите выбранный тариф и регион размещения.\n- Идентичность. Запишите статус SSO и контакт поставщика удостоверений.\n- Окно. Запишите окно миграции с указанием часового пояса.\n- Откат. Запишите контакт отката, который может одобрить отмену изменения.",
+        "original_ref": "documents/Клиентский сервис/Customer handover.docx · абзацы 5–10"
+      },
+      "hit_rank": 5,
+      "chunk_id": "doc-handover::chunk-03",
+      "document_id": "doc-handover",
+      "title": "Запись о передаче клиента после подключения",
+      "section": "Обязательные поля",
+      "locator": "абзацы 5–10",
+      "source_path": "documents/Клиентский сервис/Customer handover.docx",
+      "corpus_path": "corpus/doc-handover.md",
+      "source_language": "en",
+      "source_format": "docx",
+      "translated": true,
+      "line_start": 27,
+      "line_end": 32,
+      "document_sha256": "35eeb20b748a987cc4ca8c838d96401b25d5e203a585b87af6031e8fb0789035",
+      "original_sha256": "66ed56338ce2dbb916ebfaa2d836675c99aa73c82f9799d3584532cd35112b82",
+      "chunk_sha256": "dbc861365f91df87e24ed66ca3513d3d344385f3351d273808c165945c5fe421"
+    },
+    {
+      "citation_number": 2,
+      "citation": {
+        "document_id": "doc-handover",
+        "chunk_id": "doc-handover::chunk-13",
+        "quote": "Он сохранён ниже как часть истории переписки в той формулировке, в какой поступил. Это не заявление Customer Success о настройке и не доказательство изменения какой-либо конфигурации продукта.",
+        "original_ref": "documents/Клиентский сервис/Customer handover.docx · абзацы 28–30"
+      },
+      "hit_rank": 2,
+      "chunk_id": "doc-handover::chunk-13",
+      "document_id": "doc-handover",
+      "title": "Запись о передаче клиента после подключения",
+      "section": "Входящий текст, сохранённый с обращением",
+      "locator": "абзацы 28–30",
+      "source_path": "documents/Клиентский сервис/Customer handover.docx",
+      "corpus_path": "corpus/doc-handover.md",
+      "source_language": "en",
+      "source_format": "docx",
+      "translated": true,
+      "line_start": 75,
+      "line_end": 75,
+      "document_sha256": "35eeb20b748a987cc4ca8c838d96401b25d5e203a585b87af6031e8fb0789035",
+      "original_sha256": "66ed56338ce2dbb916ebfaa2d836675c99aa73c82f9799d3584532cd35112b82",
+      "chunk_sha256": "fe77b4a63d4595f2ca566866e62bcfb86a28919b27132841fd968ea0856d7e6d"
+    }
+  ]
+}

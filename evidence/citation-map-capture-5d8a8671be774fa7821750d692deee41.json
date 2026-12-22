@@ -1,0 +1,131 @@
+{
+  "capture_id": "capture-5d8a8671be774fa7821750d692deee41",
+  "index_id": "index-187c83a0077349a4950fd7b6b2b1662d",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "mappings": [
+    {
+      "citation_number": 1,
+      "citation": {
+        "document_id": "doc-fr-callback",
+        "chunk_id": "doc-fr-callback::chunk-03",
+        "quote": "Обычные обратные звонки доступны с понедельника по пятницу с 09:00 до 17:00 Europe/Paris.",
+        "original_ref": "documents/Франция/Rappels et jours fériés.pdf · стр. 1"
+      },
+      "hit_rank": 7,
+      "chunk_id": "doc-fr-callback::chunk-03",
+      "document_id": "doc-fr-callback",
+      "title": "Обратные звонки во Франции и праздничные дни",
+      "section": "Доступность",
+      "locator": "стр. 1",
+      "source_path": "documents/Франция/Rappels et jours fériés.pdf",
+      "corpus_path": "corpus/doc-fr-callback.md",
+      "source_language": "fr",
+      "source_format": "pdf",
+      "translated": true,
+      "line_start": 24,
+      "line_end": 27,
+      "document_sha256": "8e7c1c4d50965420cc31f1a1f6b9c07146ee6a3a757ab6fbd796cd427b2b15ff",
+      "original_sha256": "4c0eb6beb4f2f85ee234682e72d84094b3addfdce064e99939a2c2b6aa9ca29c",
+      "chunk_sha256": "2933bbd4c275c5015f55519e5ee736407cea0186138a160e87c222c84d690379"
+    },
+    {
+      "citation_number": 2,
+      "citation": {
+        "document_id": "doc-fr-callback",
+        "chunk_id": "doc-fr-callback::chunk-05",
+        "quote": "14 июля обычные обратные звонки не предлагаются.",
+        "original_ref": "documents/Франция/Rappels et jours fériés.pdf · стр. 1"
+      },
+      "hit_rank": 1,
+      "chunk_id": "doc-fr-callback::chunk-05",
+      "document_id": "doc-fr-callback",
+      "title": "Обратные звонки во Франции и праздничные дни",
+      "section": "Доступность",
+      "locator": "стр. 1",
+      "source_path": "documents/Франция/Rappels et jours fériés.pdf",
+      "corpus_path": "corpus/doc-fr-callback.md",
+      "source_language": "fr",
+      "source_format": "pdf",
+      "translated": true,
+      "line_start": 24,
+      "line_end": 27,
+      "document_sha256": "8e7c1c4d50965420cc31f1a1f6b9c07146ee6a3a757ab6fbd796cd427b2b15ff",
+      "original_sha256": "4c0eb6beb4f2f85ee234682e72d84094b3addfdce064e99939a2c2b6aa9ca29c",
+      "chunk_sha256": "6d3e345ccc9dad8b7039ef37aeb8ad628c8748f053d8018a3192374e797784f5"
+    },
+    {
+      "citation_number": 3,
+      "citation": {
+        "document_id": "doc-fr-callback",
+        "chunk_id": "doc-fr-callback::chunk-06",
+        "quote": "Инцидент P1 на договоре Enterprise сохраняет право на обратный звонок 14 июля.",
+        "original_ref": "documents/Франция/Rappels et jours fériés.pdf · стр. 1"
+      },
+      "hit_rank": 3,
+      "chunk_id": "doc-fr-callback::chunk-06",
+      "document_id": "doc-fr-callback",
+      "title": "Обратные звонки во Франции и праздничные дни",
+      "section": "Доступность",
+      "locator": "стр. 1",
+      "source_path": "documents/Франция/Rappels et jours fériés.pdf",
+      "corpus_path": "corpus/doc-fr-callback.md",
+      "source_language": "fr",
+      "source_format": "pdf",
+      "translated": true,
+      "line_start": 24,
+      "line_end": 27,
+      "document_sha256": "8e7c1c4d50965420cc31f1a1f6b9c07146ee6a3a757ab6fbd796cd427b2b15ff",
+      "original_sha256": "4c0eb6beb4f2f85ee234682e72d84094b3addfdce064e99939a2c2b6aa9ca29c",
+      "chunk_sha256": "915340e7fa6ce1c49825b02c6d433b504660d207ffb06200ee2af934941403d2"
+    },
+    {
+      "citation_number": 4,
+      "citation": {
+        "document_id": "doc-fr-callback",
+        "chunk_id": "doc-fr-callback::chunk-17",
+        "quote": "Обратный звонок остаётся возможным 14 июля и происходит максимум через 45 минут после подтверждения номера контакта.",
+        "original_ref": "documents/Франция/Rappels et jours fériés.pdf · стр. 2"
+      },
+      "hit_rank": 4,
+      "chunk_id": "doc-fr-callback::chunk-17",
+      "document_id": "doc-fr-callback",
+      "title": "Обратные звонки во Франции и праздничные дни",
+      "section": "Случай 14 июля",
+      "locator": "стр. 2",
+      "source_path": "documents/Франция/Rappels et jours fériés.pdf",
+      "corpus_path": "corpus/doc-fr-callback.md",
+      "source_language": "fr",
+      "source_format": "pdf",
+      "translated": true,
+      "line_start": 48,
+      "line_end": 48,
+      "document_sha256": "8e7c1c4d50965420cc31f1a1f6b9c07146ee6a3a757ab6fbd796cd427b2b15ff",
+      "original_sha256": "4c0eb6beb4f2f85ee234682e72d84094b3addfdce064e99939a2c2b6aa9ca29c",
+      "chunk_sha256": "a5d4ac2f0372b506099e16155e9d3d017fc940333a9c5a63d51a16772ac7bec2"
+    }
+  ]
+}

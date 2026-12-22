@@ -1,0 +1,58 @@
+{
+  "status": "finalized",
+  "capture_id": "capture-28fb10d275754428997683ab63b70905",
+  "query_id": "query-a45f188313f441bc9ce17eb302547b04",
+  "index_id": "index-187c83a0077349a4950fd7b6b2b1662d",
+  "question": "Какой предел одного вложения на Team?",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "context_state": "available",
+  "answer": "Предел одного вложения на тарифе Team — 100 MiB на один файл. Это подтверждённое Workspace Platform значение из таблицы лимитов файлов.",
+  "citations": [
+    {
+      "document_id": "doc-limits",
+      "chunk_id": "doc-limits::chunk-08",
+      "quote": "Тариф: Team | Предел файла: 100 | Единица: MiB | Применение: Один файл",
+      "original_ref": "documents/Платформа и интеграции/Лимиты файлов.xlsx · лист «Тарифы», строки 8–17",
+      "title": "Размер одного вложения (лимиты файлов)",
+      "section": "Таблица: Лимиты файлов",
+      "locator": "лист «Тарифы», строки 8–17",
+      "source_path": "documents/Платформа и интеграции/Лимиты файлов.xlsx",
+      "corpus_path": "corpus/doc-limits.md",
+      "source_language": "ru",
+      "source_format": "xlsx",
+      "translated": false,
+      "line_start": 33,
+      "line_end": 42
+    }
+  ],
+  "decision": "answer",
+  "artifact_paths": {
+    "result": "evidence/result-capture-28fb10d275754428997683ab63b70905.json",
+    "trace": "evidence/trace-capture-28fb10d275754428997683ab63b70905.json",
+    "citation-map": "evidence/citation-map-capture-28fb10d275754428997683ab63b70905.json"
+  }
+}

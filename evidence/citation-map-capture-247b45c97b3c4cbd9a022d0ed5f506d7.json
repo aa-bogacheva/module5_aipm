@@ -1,0 +1,56 @@
+{
+  "capture_id": "capture-247b45c97b3c4cbd9a022d0ed5f506d7",
+  "index_id": "index-187c83a0077349a4950fd7b6b2b1662d",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "mappings": [
+    {
+      "citation_number": 1,
+      "citation": {
+        "document_id": "doc-trash",
+        "chunk_id": "doc-trash::chunk-05",
+        "quote": "Для Team восстановление доступно в течение 30 календарных дней после удаления; проверим время этой карточки",
+        "original_ref": "documents/Клиентский сервис/Корзина и восстановление.md · строка 13"
+      },
+      "hit_rank": 1,
+      "chunk_id": "doc-trash::chunk-05",
+      "document_id": "doc-trash",
+      "title": "Корзина: разговор с клиентом и восстановление",
+      "section": "Как считать оставшееся время",
+      "locator": "строка 13",
+      "source_path": "documents/Клиентский сервис/Корзина и восстановление.md",
+      "corpus_path": "corpus/doc-trash.md",
+      "source_language": "ru",
+      "source_format": "md",
+      "translated": false,
+      "line_start": 34,
+      "line_end": 34,
+      "document_sha256": "a6e86cbb24660a3414bc26d6202a34d8dc101a600b12a00b67a916abd700e0c0",
+      "original_sha256": "7144dc463742a3e277c9fe5c259ea2ef63354bb67f952f9dcd01e0a45caaa677",
+      "chunk_sha256": "f012b91a3cdb26b7cc3d04ab5948685694ecd27796c927aeb6d6e770a8a8c2e1"
+    }
+  ]
+}

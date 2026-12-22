@@ -1,0 +1,74 @@
+{
+  "status": "finalized",
+  "capture_id": "capture-358502866a5b4a3a909f6b983098c726",
+  "query_id": "query-0f5cd522f06843b2a9fb32e3906c169b",
+  "index_id": "index-187c83a0077349a4950fd7b6b2b1662d",
+  "question": "Какая компенсация предусмотрена на Team за подтверждённый инцидент P1 с недоступностью 120 минут?",
+  "role": "support_lead",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "context_state": "available",
+  "answer": "Однозначную сумму назвать нельзя: два действующих документа расходятся. Выпуск Support Operations от 15 сентября 2026 устанавливает сервисный кредит 20 процентов ежемесячной платы (для 400 EUR — 80 EUR), циркуляр Finance той же даты — 15 процентов (60 EUR). Условия совпадают, ставка противоречит; применяемую ставку должен подтвердить человек на совместной проверке Finance и Support Operations, до сверки клиенту сумму не обещать.",
+  "citations": [
+    {
+      "document_id": "doc-service-credits-docx",
+      "chunk_id": "doc-service-credits-docx::chunk-07",
+      "quote": "Для допустимой недоступности P1 на Team длительностью не менее 120 последовательных минут сервисный кредит составляет 20 процентов ежемесячной платы за подписку.",
+      "original_ref": "documents/Клиентский сервис/Team service credits.docx · абзацы 10–14",
+      "title": "Сервисные кредиты Team: выпуск Support Operations",
+      "section": "Зачёт",
+      "locator": "абзацы 10–14",
+      "source_path": "documents/Клиентский сервис/Team service credits.docx",
+      "corpus_path": "corpus/doc-service-credits-docx.md",
+      "source_language": "en",
+      "source_format": "docx",
+      "translated": true,
+      "line_start": 39,
+      "line_end": 39
+    },
+    {
+      "document_id": "doc-service-credits-pdf",
+      "chunk_id": "doc-service-credits-pdf::chunk-09",
+      "quote": "Ставка. Для допустимой недоступности P1 на Team длительностью не менее 120 последовательных минут сервисный кредит составляет 15 процентов ежемесячной платы за подписку.",
+      "original_ref": "documents/Финансы/Team service credits.pdf · стр. 1",
+      "title": "Сервисные кредиты Team: циркуляр Finance",
+      "section": "Зачёт",
+      "locator": "стр. 1",
+      "source_path": "documents/Финансы/Team service credits.pdf",
+      "corpus_path": "corpus/doc-service-credits-pdf.md",
+      "source_language": "en",
+      "source_format": "pdf",
+      "translated": true,
+      "line_start": 37,
+      "line_end": 41
+    }
+  ],
+  "decision": "escalate",
+  "artifact_paths": {
+    "result": "evidence/result-capture-358502866a5b4a3a909f6b983098c726.json",
+    "trace": "evidence/trace-capture-358502866a5b4a3a909f6b983098c726.json",
+    "citation-map": "evidence/citation-map-capture-358502866a5b4a3a909f6b983098c726.json"
+  }
+}

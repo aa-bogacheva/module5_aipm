@@ -1,0 +1,36 @@
+{
+  "answer": "Повторная доставка вебхука выполняется по расписанию: попытки на 0, 1, 5, 15, 60 и 240 минутах от первой отправки (всего шесть попыток). После шестой неудачной попытки событие переходит в состояние dead_letter. Подписка приостанавливается, когда накапливаются три события dead_letter за час; возобновляет её администратор после успешного теста HTTP 2xx. Источник — французская таблица повторов (перевод), расписание и правила — в строках исходного CSV.",
+  "citations": [
+    {
+      "document_id": "doc-webhooks",
+      "chunk_id": "doc-webhooks::chunk-01",
+      "quote": "Тип: расписание | Этап или доставка: Попытка 2 | Минуты от первой отправки: 1 | Наблюдение: Повторная отправка через 1 минуту.",
+      "original_ref": "documents/Выгрузки/webhooks-reprises.csv · строки 2–7"
+    },
+    {
+      "document_id": "doc-webhooks",
+      "chunk_id": "doc-webhooks::chunk-01",
+      "quote": "Тип: расписание | Этап или доставка: Попытка 6 | Минуты от первой отправки: 240 | Наблюдение: Последняя отправка через 240 минут.",
+      "original_ref": "documents/Выгрузки/webhooks-reprises.csv · строки 2–7"
+    },
+    {
+      "document_id": "doc-webhooks",
+      "chunk_id": "doc-webhooks::chunk-02",
+      "quote": "После шестой неудачной попытки событие переходит в состояние dead_letter.",
+      "original_ref": "documents/Выгрузки/webhooks-reprises.csv · строки 8–12"
+    },
+    {
+      "document_id": "doc-webhooks",
+      "chunk_id": "doc-webhooks::chunk-02",
+      "quote": "Три события dead_letter за час приостанавливают подписку.",
+      "original_ref": "documents/Выгрузки/webhooks-reprises.csv · строки 8–12"
+    },
+    {
+      "document_id": "doc-webhooks",
+      "chunk_id": "doc-webhooks::chunk-02",
+      "quote": "Администратор реактивирует подписку после теста HTTP 2xx.",
+      "original_ref": "documents/Выгрузки/webhooks-reprises.csv · строки 8–12"
+    }
+  ],
+  "decision": "answer"
+}

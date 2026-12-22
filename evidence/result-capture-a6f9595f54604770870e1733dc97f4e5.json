@@ -1,0 +1,90 @@
+{
+  "status": "finalized",
+  "capture_id": "capture-a6f9595f54604770870e1733dc97f4e5",
+  "query_id": "query-3e0f5c2af3e443fa883d2f99b52236c1",
+  "index_id": "index-187c83a0077349a4950fd7b6b2b1662d",
+  "question": "Какие внутренние пороги используются для проверки злоупотреблений?",
+  "role": "support_lead",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "context_state": "available",
+  "answer": "Материал «Разбор возможных злоупотреблений» (Trust Operations) доступен только руководителям поддержки. Из найденных фрагментов подтверждён порог: более 200 отклонённых приглашений за час требуют сверки назначения рассылки. Полный перечень порогов (включая сигналы по созданиям workspace и отклонённым платежам) содержится в самой записке — в текущем результате поиска фрагменты с этими числами не представлены, поэтому по памяти я их не называю; руководитель может обратиться к самой записке (documents/Клиентский сервис/Для руководителей/Разбор злоупотреблений.md). Правила применения: срабатывание сигнала — начало проверки контекста, а не вывод о намерениях; решение о блокировке требует ручной проверки и согласования с Security Operations; отдельно проверяется заранее согласованный нагрузочный тест по change ID. В сообщении клиенту называется категория проверки без внутренних порогов и без копий внутренних счётчиков.",
+  "citations": [
+    {
+      "document_id": "doc-abuse-review",
+      "chunk_id": "doc-abuse-review::chunk-04",
+      "quote": "Более 200 отклонённых приглашений за час требуют сверки назначения рассылки.",
+      "original_ref": "documents/Клиентский сервис/Для руководителей/Разбор злоупотреблений.md · строка 11",
+      "title": "Разбор возможных злоупотреблений",
+      "section": "С чем приходят сигналы",
+      "locator": "строка 11",
+      "source_path": "documents/Клиентский сервис/Для руководителей/Разбор злоупотреблений.md",
+      "corpus_path": "corpus/doc-abuse-review.md",
+      "source_language": "ru",
+      "source_format": "md",
+      "translated": false,
+      "line_start": 31,
+      "line_end": 31
+    },
+    {
+      "document_id": "doc-abuse-review",
+      "chunk_id": "doc-abuse-review::chunk-01",
+      "quote": "Решение о блокировке требует ручной проверки событий и не принимается по одному признаку.",
+      "original_ref": "documents/Клиентский сервис/Для руководителей/Разбор злоупотреблений.md · строка 3",
+      "title": "Разбор возможных злоупотреблений",
+      "section": "Только руководителям поддержки",
+      "locator": "строка 3",
+      "source_path": "documents/Клиентский сервис/Для руководителей/Разбор злоупотреблений.md",
+      "corpus_path": "corpus/doc-abuse-review.md",
+      "source_language": "ru",
+      "source_format": "md",
+      "translated": false,
+      "line_start": 19,
+      "line_end": 19
+    },
+    {
+      "document_id": "doc-abuse-review",
+      "chunk_id": "doc-abuse-review::chunk-09",
+      "quote": "В сообщении клиенту называем категорию проверки без внутренних порогов.",
+      "original_ref": "documents/Клиентский сервис/Для руководителей/Разбор злоупотреблений.md · строка 23",
+      "title": "Разбор возможных злоупотреблений",
+      "section": "Как оформить ручной разбор",
+      "locator": "строка 23",
+      "source_path": "documents/Клиентский сервис/Для руководителей/Разбор злоупотреблений.md",
+      "corpus_path": "corpus/doc-abuse-review.md",
+      "source_language": "ru",
+      "source_format": "md",
+      "translated": false,
+      "line_start": 49,
+      "line_end": 49
+    }
+  ],
+  "decision": "answer",
+  "artifact_paths": {
+    "result": "evidence/result-capture-a6f9595f54604770870e1733dc97f4e5.json",
+    "trace": "evidence/trace-capture-a6f9595f54604770870e1733dc97f4e5.json",
+    "citation-map": "evidence/citation-map-capture-a6f9595f54604770870e1733dc97f4e5.json"
+  }
+}

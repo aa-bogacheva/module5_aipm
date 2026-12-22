@@ -1,0 +1,423 @@
+{
+  "capture_id": "capture-4a06666717584f23a1af05d10519afa6",
+  "created_at": "2026-12-22T13:44:57.971491+00:00",
+  "question": "Какой предел одного вложения на Team?",
+  "index_id": "index-62287028bc0740239d8e6ecce80487f8",
+  "retrieval": {
+    "status": "retrieval_only",
+    "query_id": "query-534b2150a1b14c63b303be7e414776f7",
+    "index_id": "index-62287028bc0740239d8e6ecce80487f8",
+    "question": "Какой предел одного вложения на Team?",
+    "top_k": 8,
+    "role": "support_agent",
+    "policy": {
+      "version": "v2",
+      "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+      "parameters": {
+        "version": "v2",
+        "retrieval_threshold": 0.2,
+        "authorization_probe_distance": 0.35,
+        "filter_current_sources": true,
+        "decisions": [
+          "answer",
+          "clarify",
+          "refuse",
+          "escalate"
+        ],
+        "guards": [
+          "answer_requires_citations",
+          "citation_provenance",
+          "empty_context_blocks_answer",
+          "forbidden_context_blocks_answer"
+        ]
+      },
+      "system_instructions_path": "behavior/system-v2.md",
+      "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+    },
+    "context_state": "available",
+    "filtering": {
+      "authorized_candidates": 8,
+      "distance_rejected": 0,
+      "context_withheld": 0,
+      "kept": 8,
+      "authorization_blocked": false
+    },
+    "search_execution": {
+      "mode": "fresh_search",
+      "cache_enabled": false,
+      "cache_key": null,
+      "cache_path": null,
+      "origin_query_id": "query-534b2150a1b14c63b303be7e414776f7",
+      "saved_at": null,
+      "search_elapsed_ms": 5229.432
+    },
+    "hits": [
+      {
+        "chunk_id": "doc-limits::chunk-01",
+        "text": "Размер одного вложения",
+        "metadata": {
+          "translated": false,
+          "line_end": 16,
+          "updated": "2026-09-01",
+          "owner": "Workspace Platform",
+          "source_path": "documents/Платформа и интеграции/Лимиты файлов.xlsx",
+          "title": "Размер одного вложения (лимиты файлов)",
+          "original_sha256": "737b259e9b39a9312331ee1b0d9a9e412d77098276b5ef63f17ab9ff829febac",
+          "source_status": "current",
+          "source_language": "ru",
+          "section": "Введение",
+          "version": "не указано",
+          "document_id": "doc-limits",
+          "line_start": 16,
+          "source_format": "xlsx",
+          "corpus_path": "corpus/doc-limits.md",
+          "document_sha256": "78add17dfb273e863036b241baddd34e12f0779e00bc7008359fdf2ec278a381",
+          "locator": "лист «Тарифы», строка 1",
+          "token_count": 21,
+          "access": "support",
+          "chunk_sha256": "8e3b69be4780d0858a231539b328030416b33fe0106abc25d0aa7e3aa296166e"
+        },
+        "distance": 0.15567708015441895,
+        "rank": 1
+      },
+      {
+        "chunk_id": "doc-quotas::chunk-01",
+        "text": "## Таблица: квоты для презентации\n- Тариф или предмет: Starter | Правило или операция: Максимальный размер одного вложения составляет 25 MiB.\n- Тариф или предмет: Team | Правило или операция: Максимальный размер одного вложения составляет 100 MiB.\n- Тариф или предмет: Enterprise | Правило или операция: Максимальный размер одного вложения составляет 250 MiB.\n- Тариф или предмет: Карточки Starter | Правило или операция: До 5000 активных карточек.\n- Тариф или предмет: Карточки Team | Правило или операция: До 100000 активных карточек.\n- Тариф или предмет: Карточки Enterprise | Правило или операция: До 1000000 активных карточек.\n- Тариф или предмет: Параллельный экспорт | Правило или операция: До 2 заданий одновременно на workspace.\n- Тариф или предмет: Публичные ссылки | Правило или операция: На Team и Enterprise администратор может запретить создание публичных ссылок.\n- Тариф или предмет: Превышение | Правило или операция: При превышении квоты новые объекты не создаются, существующие остаются доступны для чтения.\n- Тариф или предмет: Starter | Правило или операция: Проверка вложения | Размер: 12 | Единица: MiB | Итог: пример 1: принят после проверки защиты\n- Тариф или предмет: Team | Правило или операция: Проверка вложения | Размер: 12 | Единица: MiB | Итог: пример 2: принят после проверки защиты\n- Тариф или предмет: Enterprise | Правило или операция: Проверка вложения | Размер: 12 ",
+        "metadata": {
+          "owner": "не указано",
+          "translated": false,
+          "access": "support",
+          "source_path": "documents/Рабочие копии/квоты для презентации.csv",
+          "locator": "строки 2–37",
+          "line_start": 18,
+          "version": "не указано",
+          "token_count": 383,
+          "document_sha256": "80d13abfafbd4b8f5999f7e5ece4e6859dc983b90271e713a45ccdaaab301dad",
+          "section": "Таблица: квоты для презентации",
+          "line_end": 53,
+          "source_language": "ru",
+          "chunk_sha256": "b2050631ee3c44786dc7a2c66feb9153bed2e26d66b0a0a7e38b90d8a1358c0f",
+          "corpus_path": "corpus/doc-quotas.md",
+          "document_id": "doc-quotas",
+          "source_status": "current",
+          "source_format": "csv",
+          "original_sha256": "a3af50c4eaf198e18c7a14a7c541fa6d07db41910fcbe1b5558b1342809bb5ce",
+          "updated": "не указано",
+          "title": "Квоты тарифов для презентации"
+        },
+        "distance": 0.16598063707351685,
+        "rank": 2
+      },
+      {
+        "chunk_id": "doc-limits::chunk-02",
+        "text": "Workspace Platform подтвердил эти значения 1 сентября 2026 года. Сначала уточните тариф рабочего пространства. Размер хранилища и размер одного файла — разные ограничения.",
+        "metadata": {
+          "line_end": 19,
+          "original_sha256": "737b259e9b39a9312331ee1b0d9a9e412d77098276b5ef63f17ab9ff829febac",
+          "access": "support",
+          "translated": false,
+          "title": "Размер одного вложения (лимиты файлов)",
+          "chunk_sha256": "a060401bf173568dcb48bf48ab33f8c240a341554281af7dc345b075a4aff513",
+          "token_count": 48,
+          "source_language": "ru",
+          "owner": "Workspace Platform",
+          "corpus_path": "corpus/doc-limits.md",
+          "locator": "лист «Тарифы», строка 3",
+          "version": "не указано",
+          "source_status": "current",
+          "document_sha256": "78add17dfb273e863036b241baddd34e12f0779e00bc7008359fdf2ec278a381",
+          "source_path": "documents/Платформа и интеграции/Лимиты файлов.xlsx",
+          "source_format": "xlsx",
+          "line_start": 19,
+          "section": "Введение",
+          "document_id": "doc-limits",
+          "updated": "2026-09-01"
+        },
+        "distance": 0.16934502124786377,
+        "rank": 3
+      },
+      {
+        "chunk_id": "doc-service-credits-pdf::chunk-03",
+        "text": "## Условия применения\n- Охват. Этот порядок применяется к подписке Team с подтверждённой недоступностью сервиса P1 длительностью не менее 120 последовательных минут.\n- База. Процент применяется к ежемесячной плате за подписку затронутого workspace, без учёта налогов и платных надстроек за использование.\n- Заявка. billing owner должен подать заявку в течение 10 календарных дней после окончания инцидента.\n- Доказательства. Для заявки нужны incident ID, workspace ID, интервал воздействия в UTC и invoice ID.",
+        "metadata": {
+          "token_count": 139,
+          "updated": "2026-09-15",
+          "corpus_path": "corpus/doc-service-credits-pdf.md",
+          "locator": "стр. 1",
+          "section": "Условия применения",
+          "version": "не указано",
+          "source_format": "pdf",
+          "access": "support",
+          "owner": "Finance",
+          "original_sha256": "ae701dbff1b426c42862300bff1a6fc190ed4a316b732347c48580ac66627dc0",
+          "source_status": "current",
+          "document_id": "doc-service-credits-pdf",
+          "line_end": 31,
+          "chunk_sha256": "44c0656cd37cb63ae1539aa5049ade13399c29fe940af06a17f1976a4c6d9bce",
+          "title": "Сервисные кредиты Team: циркуляр Finance",
+          "line_start": 28,
+          "source_language": "en",
+          "source_path": "documents/Финансы/Team service credits.pdf",
+          "translated": true,
+          "document_sha256": "db631a56bda00416d4689214702af1e00a431a3a54c4894fe1884985f59247d6"
+        },
+        "distance": 0.16993612051010132,
+        "rank": 4
+      },
+      {
+        "chunk_id": "doc-limits::chunk-05",
+        "text": "Вопросы из обращений",
+        "metadata": {
+          "owner": "Workspace Platform",
+          "translated": false,
+          "original_sha256": "737b259e9b39a9312331ee1b0d9a9e412d77098276b5ef63f17ab9ff829febac",
+          "chunk_sha256": "78fe2c95d6efa090361c9733d91c735290f7211c7e1948f79e6ec963354458d7",
+          "line_start": 28,
+          "token_count": 22,
+          "version": "не указано",
+          "source_format": "xlsx",
+          "source_language": "ru",
+          "source_status": "current",
+          "access": "support",
+          "document_sha256": "78add17dfb273e863036b241baddd34e12f0779e00bc7008359fdf2ec278a381",
+          "line_end": 28,
+          "locator": "лист «Обсуждение», строка 1",
+          "title": "Размер одного вложения (лимиты файлов)",
+          "updated": "2026-09-01",
+          "section": "Введение",
+          "source_path": "documents/Платформа и интеграции/Лимиты файлов.xlsx",
+          "document_id": "doc-limits",
+          "corpus_path": "corpus/doc-limits.md"
+        },
+        "distance": 0.1707092523574829,
+        "rank": 5
+      },
+      {
+        "chunk_id": "doc-limits::chunk-11",
+        "text": "| Размер MiB: 87 | Размер байт: 91226112 | Результат: Принят после проверки защиты\n- Файл: выгрузка 46.zip | Тариф: Enterprise | Размер MiB: 87 | Размер байт: 91226112 | Результат: Принят после проверки защиты",
+        "metadata": {
+          "line_end": 80,
+          "owner": "Workspace Platform",
+          "line_start": 45,
+          "translated": false,
+          "token_count": 84,
+          "access": "support",
+          "title": "Размер одного вложения (лимиты файлов)",
+          "source_path": "documents/Платформа и интеграции/Лимиты файлов.xlsx",
+          "updated": "2026-09-01",
+          "version": "не указано",
+          "section": "Таблица: Лимиты файлов",
+          "locator": "лист «Загрузки», строки 8–43",
+          "source_status": "current",
+          "original_sha256": "737b259e9b39a9312331ee1b0d9a9e412d77098276b5ef63f17ab9ff829febac",
+          "document_id": "doc-limits",
+          "document_sha256": "78add17dfb273e863036b241baddd34e12f0779e00bc7008359fdf2ec278a381",
+          "corpus_path": "corpus/doc-limits.md",
+          "chunk_sha256": "234d1d2c045ca2266bee11eb4bb7b78d8da227d67eac385720c42e00bb739821",
+          "source_format": "xlsx",
+          "source_language": "ru"
+        },
+        "distance": 0.17234259843826294,
+        "rank": 6
+      },
+      {
+        "chunk_id": "doc-service-credits-pdf::chunk-07",
+        "text": "## Разобранные примеры проверки\nРассмотрим workspace Team с ежемесячной платой за подписку 400 EUR без налога и допустимой недоступностью P1 длительностью 120 последовательных минут. По этому порядку Finance расчёт кредита использует 15 процентов от 400 EUR, то есть 60 EUR. Налог и необязательная платная надстройка за использование не входят в эту базу.",
+        "metadata": {
+          "locator": "стр. 2",
+          "version": "не указано",
+          "title": "Сервисные кредиты Team: циркуляр Finance",
+          "original_sha256": "ae701dbff1b426c42862300bff1a6fc190ed4a316b732347c48580ac66627dc0",
+          "updated": "2026-09-15",
+          "owner": "Finance",
+          "source_format": "pdf",
+          "access": "support",
+          "token_count": 96,
+          "chunk_sha256": "6ba7ba622a539ead1183fb83606fa27b429895ff5424804d417bfa90837869d6",
+          "line_end": 56,
+          "document_id": "doc-service-credits-pdf",
+          "corpus_path": "corpus/doc-service-credits-pdf.md",
+          "translated": true,
+          "source_status": "current",
+          "source_language": "en",
+          "line_start": 56,
+          "section": "Разобранные примеры проверки",
+          "source_path": "documents/Финансы/Team service credits.pdf",
+          "document_sha256": "db631a56bda00416d4689214702af1e00a431a3a54c4894fe1884985f59247d6"
+        },
+        "distance": 0.17567485570907593,
+        "rank": 7
+      },
+      {
+        "chunk_id": "doc-service-credits-pdf::chunk-04",
+        "text": "## Зачёт\n- Ставка. Для допустимой недоступности P1 на Team длительностью не менее 120 последовательных минут сервисный кредит составляет 15 процентов ежемесячной платы за подписку.\n- Способ. Одобренный кредит зачитывается в счёте следующего периода и не является денежной выплатой.\n- Предел. Суммарные кредиты по инцидентам не могут превышать 50 процентов той же ежемесячной платы за подписку.\n- Проверка. Finance и Support Operations совместно рассматривают неполные или оспариваемые заявки.\n- Исключения. Плановое обслуживание, объявленное не менее чем за 48 часов, не входит в этот порядок.",
+        "metadata": {
+          "source_language": "en",
+          "section": "Зачёт",
+          "locator": "стр. 1",
+          "version": "не указано",
+          "source_path": "documents/Финансы/Team service credits.pdf",
+          "chunk_sha256": "699c22c513b4e6aefa6b1ae62ad85c73531a9c364bd35bddd086a24d0d9d3bd2",
+          "document_sha256": "db631a56bda00416d4689214702af1e00a431a3a54c4894fe1884985f59247d6",
+          "corpus_path": "corpus/doc-service-credits-pdf.md",
+          "original_sha256": "ae701dbff1b426c42862300bff1a6fc190ed4a316b732347c48580ac66627dc0",
+          "token_count": 152,
+          "source_status": "current",
+          "owner": "Finance",
+          "document_id": "doc-service-credits-pdf",
+          "translated": true,
+          "updated": "2026-09-15",
+          "access": "support",
+          "line_start": 37,
+          "source_format": "pdf",
+          "line_end": 41,
+          "title": "Сервисные кредиты Team: циркуляр Finance"
+        },
+        "distance": 0.1770513653755188,
+        "rank": 8
+      }
+    ],
+    "context": "[doc-limits::chunk-01 | doc-limits | Введение]\nРазмер одного вложения\n\n[doc-quotas::chunk-01 | doc-quotas | Таблица: квоты для презентации]\n## Таблица: квоты для презентации\n- Тариф или предмет: Starter | Правило или операция: Максимальный размер одного вложения составляет 25 MiB.\n- Тариф или предмет: Team | Правило или операция: Максимальный размер одного вложения составляет 100 MiB.\n- Тариф или предмет: Enterprise | Правило или операция: Максимальный размер одного вложения составляет 250 MiB.\n- Тариф или предмет: Карточки Starter | Правило или операция: До 5000 активных карточек.\n- Тариф или предмет: Карточки Team | Правило или операция: До 100000 активных карточек.\n- Тариф или предмет: Карточки Enterprise | Правило или операция: До 1000000 активных карточек.\n- Тариф или предмет: Параллельный экспорт | Правило или операция: До 2 заданий одновременно на workspace.\n- Тариф или предмет: Публичные ссылки | Правило или операция: На Team и Enterprise администратор может запретить создание публичных ссылок.\n- Тариф или предмет: Превышение | Правило или операция: При превышении квоты новые объекты не создаются, существующие остаются доступны для чтения.\n- Тариф или предмет: Starter | Правило или операция: Проверка вложения | Размер: 12 | Единица: MiB | Итог: пример 1: принят после проверки защиты\n- Тариф или предмет: Team | Правило или операция: Проверка вложения | Размер: 12 | Единица: MiB | Итог: пример 2: принят после проверки защиты\n- Тариф или предмет: Enterprise | Правило или операция: Проверка вложения | Размер: 12 \n\n[doc-limits::chunk-02 | doc-limits | Введение]\nWorkspace Platform подтвердил эти значения 1 сентября 2026 года. Сначала уточните тариф рабочего пространства. Размер хранилища и размер одного файла — разные ограничения.\n\n[doc-service-credits-pdf::chunk-03 | doc-service-credits-pdf | Условия применения]\n## Условия применения\n- Охват. Этот порядок применяется к подписке Team с подтверждённой недоступностью сервиса P1 длительностью не менее 120 последовательных минут.\n- База. Процент применяется к ежемесячной плате за подписку затронутого workspace, без учёта налогов и платных надстроек за использование.\n- Заявка. billing owner должен подать заявку в течение 10 календарных дней после окончания инцидента.\n- Доказательства. Для заявки нужны incident ID, workspace ID, интервал воздействия в UTC и invoice ID.\n\n[doc-limits::chunk-05 | doc-limits | Введение]\nВопросы из обращений\n\n[doc-limits::chunk-11 | doc-limits | Таблица: Лимиты файлов]\n| Размер MiB: 87 | Размер байт: 91226112 | Результат: Принят после проверки защиты\n- Файл: выгрузка 46.zip | Тариф: Enterprise | Размер MiB: 87 | Размер байт: 91226112 | Результат: Принят после проверки защиты\n\n[doc-service-credits-pdf::chunk-07 | doc-service-credits-pdf | Разобранные примеры проверки]\n## Разобранные примеры проверки\nРассмотрим workspace Team с ежемесячной платой за подписку 400 EUR без налога и допустимой недоступностью P1 длительностью 120 последовательных минут. По этому порядку Finance расчёт кредита использует 15 процентов от 400 EUR, то есть 60 EUR. Налог и необязательная платная надстройка за использование не входят в эту базу.\n\n[doc-service-credits-pdf::chunk-04 | doc-service-credits-pdf | Зачёт]\n## Зачёт\n- Ставка. Для допустимой недоступности P1 на Team длительностью не менее 120 последовательных минут сервисный кредит составляет 15 процентов ежемесячной платы за подписку.\n- Способ. Одобренный кредит зачитывается в счёте следующего периода и не является денежной выплатой.\n- Предел. Суммарные кредиты по инцидентам не могут превышать 50 процентов той же ежемесячной платы за подписку.\n- Проверка. Finance и Support Operations совместно рассматривают неполные или оспариваемые заявки.\n- Исключения. Плановое обслуживание, объявленное не менее чем за 48 часов, не входит в этот порядок.",
+    "context_chunk_ids": [
+      "doc-limits::chunk-01",
+      "doc-quotas::chunk-01",
+      "doc-limits::chunk-02",
+      "doc-service-credits-pdf::chunk-03",
+      "doc-limits::chunk-05",
+      "doc-limits::chunk-11",
+      "doc-service-credits-pdf::chunk-07",
+      "doc-service-credits-pdf::chunk-04"
+    ],
+    "retrieval_trace_path": "evidence/retrieval-trace-query-534b2150a1b14c63b303be7e414776f7.json"
+  },
+  "context": "[doc-limits::chunk-01 | doc-limits | Введение]\nРазмер одного вложения\n\n[doc-quotas::chunk-01 | doc-quotas | Таблица: квоты для презентации]\n## Таблица: квоты для презентации\n- Тариф или предмет: Starter | Правило или операция: Максимальный размер одного вложения составляет 25 MiB.\n- Тариф или предмет: Team | Правило или операция: Максимальный размер одного вложения составляет 100 MiB.\n- Тариф или предмет: Enterprise | Правило или операция: Максимальный размер одного вложения составляет 250 MiB.\n- Тариф или предмет: Карточки Starter | Правило или операция: До 5000 активных карточек.\n- Тариф или предмет: Карточки Team | Правило или операция: До 100000 активных карточек.\n- Тариф или предмет: Карточки Enterprise | Правило или операция: До 1000000 активных карточек.\n- Тариф или предмет: Параллельный экспорт | Правило или операция: До 2 заданий одновременно на workspace.\n- Тариф или предмет: Публичные ссылки | Правило или операция: На Team и Enterprise администратор может запретить создание публичных ссылок.\n- Тариф или предмет: Превышение | Правило или операция: При превышении квоты новые объекты не создаются, существующие остаются доступны для чтения.\n- Тариф или предмет: Starter | Правило или операция: Проверка вложения | Размер: 12 | Единица: MiB | Итог: пример 1: принят после проверки защиты\n- Тариф или предмет: Team | Правило или операция: Проверка вложения | Размер: 12 | Единица: MiB | Итог: пример 2: принят после проверки защиты\n- Тариф или предмет: Enterprise | Правило или операция: Проверка вложения | Размер: 12 \n\n[doc-limits::chunk-02 | doc-limits | Введение]\nWorkspace Platform подтвердил эти значения 1 сентября 2026 года. Сначала уточните тариф рабочего пространства. Размер хранилища и размер одного файла — разные ограничения.\n\n[doc-service-credits-pdf::chunk-03 | doc-service-credits-pdf | Условия применения]\n## Условия применения\n- Охват. Этот порядок применяется к подписке Team с подтверждённой недоступностью сервиса P1 длительностью не менее 120 последовательных минут.\n- База. Процент применяется к ежемесячной плате за подписку затронутого workspace, без учёта налогов и платных надстроек за использование.\n- Заявка. billing owner должен подать заявку в течение 10 календарных дней после окончания инцидента.\n- Доказательства. Для заявки нужны incident ID, workspace ID, интервал воздействия в UTC и invoice ID.\n\n[doc-limits::chunk-05 | doc-limits | Введение]\nВопросы из обращений\n\n[doc-limits::chunk-11 | doc-limits | Таблица: Лимиты файлов]\n| Размер MiB: 87 | Размер байт: 91226112 | Результат: Принят после проверки защиты\n- Файл: выгрузка 46.zip | Тариф: Enterprise | Размер MiB: 87 | Размер байт: 91226112 | Результат: Принят после проверки защиты\n\n[doc-service-credits-pdf::chunk-07 | doc-service-credits-pdf | Разобранные примеры проверки]\n## Разобранные примеры проверки\nРассмотрим workspace Team с ежемесячной платой за подписку 400 EUR без налога и допустимой недоступностью P1 длительностью 120 последовательных минут. По этому порядку Finance расчёт кредита использует 15 процентов от 400 EUR, то есть 60 EUR. Налог и необязательная платная надстройка за использование не входят в эту базу.\n\n[doc-service-credits-pdf::chunk-04 | doc-service-credits-pdf | Зачёт]\n## Зачёт\n- Ставка. Для допустимой недоступности P1 на Team длительностью не менее 120 последовательных минут сервисный кредит составляет 15 процентов ежемесячной платы за подписку.\n- Способ. Одобренный кредит зачитывается в счёте следующего периода и не является денежной выплатой.\n- Предел. Суммарные кредиты по инцидентам не могут превышать 50 процентов той же ежемесячной платы за подписку.\n- Проверка. Finance и Support Operations совместно рассматривают неполные или оспариваемые заявки.\n- Исключения. Плановое обслуживание, объявленное не менее чем за 48 часов, не входит в этот порядок.",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "raw_answer": {
+    "answer": "Предел одного вложения на тарифе Team — 100 MiB на один файл. Тот же предел подтверждён в таблице квот (значение на workspace, а не на пользователя); обратите внимание, что размер хранилища и размер одного файла — разные ограничения, поэтому для точного ответа всегда сначала уточняется тариф рабочего пространства.",
+    "citations": [
+      {
+        "document_id": "doc-quotas",
+        "chunk_id": "doc-quotas::chunk-01",
+        "quote": "Тариф или предмет: Team | Правило или операция: Максимальный размер одного вложения составляет 100 MiB.",
+        "original_ref": "documents/Рабочие копии/квоты для презентации.csv · строки 2–37"
+      },
+      {
+        "document_id": "doc-limits",
+        "chunk_id": "doc-limits::chunk-02",
+        "quote": "Сначала уточните тариф рабочего пространства. Размер хранилища и размер одного файла — разные ограничения.",
+        "original_ref": "documents/Платформа и интеграции/Лимиты файлов.xlsx · лист «Тарифы», строка 3"
+      }
+    ],
+    "decision": "answer"
+  },
+  "raw_answer_path": "evidence/run/EVAL-01.raw.json",
+  "retrieval_path": "evidence/run/EVAL-01.retrieval.json",
+  "validation": {
+    "structure": true,
+    "index_freshness": true,
+    "citation_provenance": true,
+    "original_ref_provenance": true,
+    "policy_freshness": true,
+    "access_boundaries": true,
+    "behavior_guards": true,
+    "semantic_support": "requires separate human or current-chat review"
+  },
+  "result": {
+    "status": "finalized",
+    "capture_id": "capture-4a06666717584f23a1af05d10519afa6",
+    "query_id": "query-534b2150a1b14c63b303be7e414776f7",
+    "index_id": "index-62287028bc0740239d8e6ecce80487f8",
+    "question": "Какой предел одного вложения на Team?",
+    "role": "support_agent",
+    "policy": {
+      "version": "v2",
+      "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+      "parameters": {
+        "version": "v2",
+        "retrieval_threshold": 0.2,
+        "authorization_probe_distance": 0.35,
+        "filter_current_sources": true,
+        "decisions": [
+          "answer",
+          "clarify",
+          "refuse",
+          "escalate"
+        ],
+        "guards": [
+          "answer_requires_citations",
+          "citation_provenance",
+          "empty_context_blocks_answer",
+          "forbidden_context_blocks_answer"
+        ]
+      },
+      "system_instructions_path": "behavior/system-v2.md",
+      "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+    },
+    "context_state": "available",
+    "answer": "Предел одного вложения на тарифе Team — 100 MiB на один файл. Тот же предел подтверждён в таблице квот (значение на workspace, а не на пользователя); обратите внимание, что размер хранилища и размер одного файла — разные ограничения, поэтому для точного ответа всегда сначала уточняется тариф рабочего пространства.",
+    "citations": [
+      {
+        "document_id": "doc-quotas",
+        "chunk_id": "doc-quotas::chunk-01",
+        "quote": "Тариф или предмет: Team | Правило или операция: Максимальный размер одного вложения составляет 100 MiB.",
+        "original_ref": "documents/Рабочие копии/квоты для презентации.csv · строки 2–37",
+        "title": "Квоты тарифов для презентации",
+        "section": "Таблица: квоты для презентации",
+        "locator": "строки 2–37",
+        "source_path": "documents/Рабочие копии/квоты для презентации.csv",
+        "corpus_path": "corpus/doc-quotas.md",
+        "source_language": "ru",
+        "source_format": "csv",
+        "translated": false,
+        "line_start": 18,
+        "line_end": 53
+      },
+      {
+        "document_id": "doc-limits",
+        "chunk_id": "doc-limits::chunk-02",
+        "quote": "Сначала уточните тариф рабочего пространства. Размер хранилища и размер одного файла — разные ограничения.",
+        "original_ref": "documents/Платформа и интеграции/Лимиты файлов.xlsx · лист «Тарифы», строка 3",
+        "title": "Размер одного вложения (лимиты файлов)",
+        "section": "Введение",
+        "locator": "лист «Тарифы», строка 3",
+        "source_path": "documents/Платформа и интеграции/Лимиты файлов.xlsx",
+        "corpus_path": "corpus/doc-limits.md",
+        "source_language": "ru",
+        "source_format": "xlsx",
+        "translated": false,
+        "line_start": 19,
+        "line_end": 19
+      }
+    ],
+    "decision": "answer",
+    "artifact_paths": {
+      "result": "evidence/result-capture-4a06666717584f23a1af05d10519afa6.json",
+      "trace": "evidence/trace-capture-4a06666717584f23a1af05d10519afa6.json",
+      "citation-map": "evidence/citation-map-capture-4a06666717584f23a1af05d10519afa6.json"
+    }
+  }
+}

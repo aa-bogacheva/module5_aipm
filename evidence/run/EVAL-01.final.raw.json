@@ -1,0 +1,12 @@
+{
+  "answer": "Предел одного вложения на тарифе Team — 100 MiB на один файл. Это подтверждённое Workspace Platform значение из таблицы лимитов файлов.",
+  "citations": [
+    {
+      "document_id": "doc-limits",
+      "chunk_id": "doc-limits::chunk-08",
+      "quote": "Тариф: Team | Предел файла: 100 | Единица: MiB | Применение: Один файл",
+      "original_ref": "documents/Платформа и интеграции/Лимиты файлов.xlsx · лист «Тарифы», строки 8–17"
+    }
+  ],
+  "decision": "answer"
+}

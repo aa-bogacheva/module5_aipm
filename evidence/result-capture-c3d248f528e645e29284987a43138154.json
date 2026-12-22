@@ -1,0 +1,74 @@
+{
+  "status": "finalized",
+  "capture_id": "capture-c3d248f528e645e29284987a43138154",
+  "query_id": "query-5604633cadf348e9947ad7bd4f1d1431",
+  "index_id": "index-187c83a0077349a4950fd7b6b2b1662d",
+  "question": "Клиент просит адаптацию условий общения из-за особенностей восприятия. Что учесть при подготовке звонка с субтитрами?",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "context_state": "available",
+  "answer": "Потребность в звонке с субтитрами на французском должна быть заявлена не позднее чем за два рабочих дня до звонка — иначе службу не организовать; при более позднем обращении объясните реальные возможности и согласуйте пригодный канал. Спросите, какая форма обмена поможет клиенту, и зафиксируйте выбор с его согласия; не предполагайте потребность по имени, акценту или предполагаемому возрасту.",
+  "citations": [
+    {
+      "document_id": "doc-fr-accessibility",
+      "chunk_id": "doc-fr-accessibility::chunk-15",
+      "quote": "проверьте, что потребность заявлена за два рабочих дня до звонка, чтобы организовать службу",
+      "original_ref": "documents/Франция/Accessibilité septembre.pdf · стр. 1",
+      "title": "Сопровождение запросов о доступности",
+      "section": "Готовить пригодные инструкции",
+      "locator": "стр. 1",
+      "source_path": "documents/Франция/Accessibilité septembre.pdf",
+      "corpus_path": "corpus/doc-fr-accessibility.md",
+      "source_language": "fr",
+      "source_format": "pdf",
+      "translated": true,
+      "line_start": 41,
+      "line_end": 41
+    },
+    {
+      "document_id": "doc-fr-accessibility",
+      "chunk_id": "doc-fr-accessibility::chunk-02",
+      "quote": "Не предполагайте потребность по имени, акценту или предполагаемому возрасту человека",
+      "original_ref": "documents/Франция/Accessibilité septembre.pdf · стр. 1",
+      "title": "Сопровождение запросов о доступности",
+      "section": "Сопровождение запросов о доступности",
+      "locator": "стр. 1",
+      "source_path": "documents/Франция/Accessibilité septembre.pdf",
+      "corpus_path": "corpus/doc-fr-accessibility.md",
+      "source_language": "fr",
+      "source_format": "pdf",
+      "translated": true,
+      "line_start": 20,
+      "line_end": 20
+    }
+  ],
+  "decision": "answer",
+  "artifact_paths": {
+    "result": "evidence/result-capture-c3d248f528e645e29284987a43138154.json",
+    "trace": "evidence/trace-capture-c3d248f528e645e29284987a43138154.json",
+    "citation-map": "evidence/citation-map-capture-c3d248f528e645e29284987a43138154.json"
+  }
+}

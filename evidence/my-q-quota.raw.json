@@ -1,0 +1,18 @@
+{
+  "answer": "Официальная месячная квота сообщений помощника на тарифе Team — 1200 сообщений на workspace в месяц (опубликованная тарифная сетка Assistant Product). Квота назначается на workspace, а не на пользователя; неиспользованный остаток истекает в конце месяца, обнуление — первого дня месяца в 00:00 UTC. Источник — французская книга Excel (переведена), строки тарифной сетки: лист «Abonnement».",
+  "citations": [
+    {
+      "document_id": "doc-fr-assistant-quota",
+      "chunk_id": "doc-fr-assistant-quota::chunk-05",
+      "quote": "Предложение или тема: Team | Значение: 1200 | Единица: сообщений | Условие: на workspace в месяц",
+      "original_ref": "documents/Франция/Assistant abonnement.xlsx · лист «Abonnement», строки 8–16"
+    },
+    {
+      "document_id": "doc-fr-assistant-quota",
+      "chunk_id": "doc-fr-assistant-quota::chunk-50",
+      "quote": "Вопрос: Сколько для Team? | Ответ: 1200 сообщений на workspace в месяц",
+      "original_ref": "documents/Франция/Assistant abonnement.xlsx · лист «Questions clients», строки 6–12"
+    }
+  ],
+  "decision": "answer"
+}

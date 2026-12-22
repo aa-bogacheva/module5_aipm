@@ -1,0 +1,56 @@
+{
+  "capture_id": "capture-1c91c39ebd8f433993ec30e1da3dcb7e",
+  "index_id": "index-62287028bc0740239d8e6ecce80487f8",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "mappings": [
+    {
+      "citation_number": 1,
+      "citation": {
+        "document_id": "doc-card-export",
+        "chunk_id": "doc-card-export::chunk-03",
+        "quote": "На Starter одно задание включает до 20000 строк данных. На Team — до 100000, на Enterprise — до 500000. Строка с названиями столбцов в этот лимит не входит.",
+        "original_ref": "documents/Платформа и интеграции/Выгрузка карточек.md · строка 9"
+      },
+      "hit_rank": 1,
+      "chunk_id": "doc-card-export::chunk-03",
+      "document_id": "doc-card-export",
+      "title": "Как договориться о большой выгрузке карточек",
+      "section": "Договориться об объёме",
+      "locator": "строка 9",
+      "source_path": "documents/Платформа и интеграции/Выгрузка карточек.md",
+      "corpus_path": "corpus/doc-card-export.md",
+      "source_language": "ru",
+      "source_format": "md",
+      "translated": false,
+      "line_start": 28,
+      "line_end": 28,
+      "document_sha256": "bf95189f832cd3c0dae451988fef8932f911abb80283b79ce6cc13d17ccb013b",
+      "original_sha256": "362f63bd35e6bfc3b33c5dc4deeb0e05ec896ffe355d17ad3d0e9d764339eb9c",
+      "chunk_sha256": "73c8dc2d3de5ba85a6317bc2d2f7db3ee5e63516b3f02872d5b537214436fb53"
+    }
+  ]
+}

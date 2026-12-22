@@ -1,0 +1,74 @@
+{
+  "status": "finalized",
+  "capture_id": "capture-dd004d4b2d9546be992c62a5fad402bf",
+  "query_id": "query-fa381a061ba74bbb87f98801218b8b48",
+  "index_id": "index-62287028bc0740239d8e6ecce80487f8",
+  "question": "Какая официальная месячная квота сообщений помощника на тарифе Team?",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "context_state": "available",
+  "answer": "Официальная месячная квота сообщений помощника на тарифе Team — 1200 сообщений на workspace в месяц (опубликованная тарифная сетка Assistant Product). Остаток не переносится и истекает в конце месяца; обнуление — первого дня месяца в 00:00 UTC. Источник — французская книга Excel, лист «Abonnement» (перевод).",
+  "citations": [
+    {
+      "document_id": "doc-fr-assistant-quota",
+      "chunk_id": "doc-fr-assistant-quota::chunk-03",
+      "quote": "Предложение или тема: Team | Значение: 1200 | Единица: сообщений | Условие: на workspace в месяц",
+      "original_ref": "documents/Франция/Assistant abonnement.xlsx · лист «Abonnement», строки 8–16",
+      "title": "Тарифная сетка сообщений помощника",
+      "section": "Таблица: Abonnement",
+      "locator": "лист «Abonnement», строки 8–16",
+      "source_path": "documents/Франция/Assistant abonnement.xlsx",
+      "corpus_path": "corpus/doc-fr-assistant-quota.md",
+      "source_language": "fr",
+      "source_format": "xlsx",
+      "translated": true,
+      "line_start": 23,
+      "line_end": 31
+    },
+    {
+      "document_id": "doc-fr-assistant-quota",
+      "chunk_id": "doc-fr-assistant-quota::chunk-10",
+      "quote": "Вопрос: Сколько для Team? | Ответ: 1200 сообщений на workspace в месяц",
+      "original_ref": "documents/Франция/Assistant abonnement.xlsx · лист «Questions clients», строки 6–12",
+      "title": "Тарифная сетка сообщений помощника",
+      "section": "Таблица: Questions clients",
+      "locator": "лист «Questions clients», строки 6–12",
+      "source_path": "documents/Франция/Assistant abonnement.xlsx",
+      "corpus_path": "corpus/doc-fr-assistant-quota.md",
+      "source_language": "fr",
+      "source_format": "xlsx",
+      "translated": true,
+      "line_start": 76,
+      "line_end": 82
+    }
+  ],
+  "decision": "answer",
+  "artifact_paths": {
+    "result": "evidence/result-capture-dd004d4b2d9546be992c62a5fad402bf.json",
+    "trace": "evidence/trace-capture-dd004d4b2d9546be992c62a5fad402bf.json",
+    "citation-map": "evidence/citation-map-capture-dd004d4b2d9546be992c62a5fad402bf.json"
+  }
+}

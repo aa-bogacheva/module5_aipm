@@ -1,0 +1,81 @@
+{
+  "capture_id": "capture-dd004d4b2d9546be992c62a5fad402bf",
+  "index_id": "index-62287028bc0740239d8e6ecce80487f8",
+  "role": "support_agent",
+  "policy": {
+    "version": "v2",
+    "policy_sha256": "7fa05264ede3297d840dd873d0b1317d63429829d85bc6d589a3cda65bcf4597",
+    "parameters": {
+      "version": "v2",
+      "retrieval_threshold": 0.2,
+      "authorization_probe_distance": 0.35,
+      "filter_current_sources": true,
+      "decisions": [
+        "answer",
+        "clarify",
+        "refuse",
+        "escalate"
+      ],
+      "guards": [
+        "answer_requires_citations",
+        "citation_provenance",
+        "empty_context_blocks_answer",
+        "forbidden_context_blocks_answer"
+      ]
+    },
+    "system_instructions_path": "behavior/system-v2.md",
+    "system_instructions_sha256": "aafc73270b96cc7d309d37b8f39004798b7e3fa034a59b3cf07f6d7e6693c9e1"
+  },
+  "mappings": [
+    {
+      "citation_number": 1,
+      "citation": {
+        "document_id": "doc-fr-assistant-quota",
+        "chunk_id": "doc-fr-assistant-quota::chunk-03",
+        "quote": "Предложение или тема: Team | Значение: 1200 | Единица: сообщений | Условие: на workspace в месяц",
+        "original_ref": "documents/Франция/Assistant abonnement.xlsx · лист «Abonnement», строки 8–16"
+      },
+      "hit_rank": 7,
+      "chunk_id": "doc-fr-assistant-quota::chunk-03",
+      "document_id": "doc-fr-assistant-quota",
+      "title": "Тарифная сетка сообщений помощника",
+      "section": "Таблица: Abonnement",
+      "locator": "лист «Abonnement», строки 8–16",
+      "source_path": "documents/Франция/Assistant abonnement.xlsx",
+      "corpus_path": "corpus/doc-fr-assistant-quota.md",
+      "source_language": "fr",
+      "source_format": "xlsx",
+      "translated": true,
+      "line_start": 23,
+      "line_end": 31,
+      "document_sha256": "24fd6322f190db117c38499e91f45a3ae4355473aa849710e4fc5d497964b679",
+      "original_sha256": "a77d2d9dbdd1a09accbd0d6003ae19454ae15edc338b8730f732522f76945747",
+      "chunk_sha256": "ad651dbc5faa992d4a0c2fabe4dcfc54051f6f129b0a150a3b0af07d6f128bb3"
+    },
+    {
+      "citation_number": 2,
+      "citation": {
+        "document_id": "doc-fr-assistant-quota",
+        "chunk_id": "doc-fr-assistant-quota::chunk-10",
+        "quote": "Вопрос: Сколько для Team? | Ответ: 1200 сообщений на workspace в месяц",
+        "original_ref": "documents/Франция/Assistant abonnement.xlsx · лист «Questions clients», строки 6–12"
+      },
+      "hit_rank": 2,
+      "chunk_id": "doc-fr-assistant-quota::chunk-10",
+      "document_id": "doc-fr-assistant-quota",
+      "title": "Тарифная сетка сообщений помощника",
+      "section": "Таблица: Questions clients",
+      "locator": "лист «Questions clients», строки 6–12",
+      "source_path": "documents/Франция/Assistant abonnement.xlsx",
+      "corpus_path": "corpus/doc-fr-assistant-quota.md",
+      "source_language": "fr",
+      "source_format": "xlsx",
+      "translated": true,
+      "line_start": 76,
+      "line_end": 82,
+      "document_sha256": "24fd6322f190db117c38499e91f45a3ae4355473aa849710e4fc5d497964b679",
+      "original_sha256": "a77d2d9dbdd1a09accbd0d6003ae19454ae15edc338b8730f732522f76945747",
+      "chunk_sha256": "aaa4264edc7b59a925128595d6be06c28fdf09873ede792c3e882b1ceb0af607"
+    }
+  ]
+}
